@@ -47,7 +47,7 @@
 ### pixeling
 데스크톱 앱 본체 · 2026-09-08 ~ 12-01 · 커밋 13,513 / 13,931 · 공개 릴리스 173번
 
-Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,296개.
+Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,332개.
 
 ### pixeling-claude · pixeling-gemini · pixeling-grok
 AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 75 · 76 (모두 본인)
@@ -62,12 +62,12 @@ AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 75 · 76 (모두 본인)
 ### pixeling-preset-editor
 프리셋 렌더 엔진 · 2026-09-28 ~ 10-20 · 커밋 162 / 162
 
-AI가 쓴 `project.json`을 쇼츠 영상으로 늘 똑같이 렌더하는 엔진 · CLI(`validate` · `frame` · `render` · `probe` · `sound`). 미리보기 · 출력 · AI 확인 프레임이 같은 순수 함수와 Skia(CanvasKit WASM)를 쓰고, 폰트는 sha256으로 고정, 한글 띄어쓰기 줄바꿈을 직접 구현, 문제는 JSON 경로와 한국어 문장으로 돌려줍니다. TypeScript, zod, ffmpeg. 골든 프레임 비교로 검증합니다.
+AI가 쓴 `project.json`을 같은 입력이면 같은 프레임으로 렌더하는 엔진 · CLI(`validate` · `frame` · `render` · `probe` · `sound`). 미리보기 · 출력 · AI 확인 프레임이 같은 순수 함수와 Skia(CanvasKit WASM)를 쓰고, 폰트는 sha256으로 고정, 한글 띄어쓰기 줄바꿈을 직접 구현, 문제는 JSON 경로와 한국어 문장으로 돌려줍니다. TypeScript, zod, ffmpeg. 골든 프레임 비교로 검증합니다.
 
 ### pixeling-filmcraft
 FilmCraft 개조판(Pixeling Ezitor) · 2026-10-16 · 커밋 10 / 1,963
 
-MIT · Apache-2.0 오픈소스 영상 편집기 FilmCraft(Rust · WebAssembly)를 Pixeling 안에서 쓰도록 고친 판. 호스트 다리, 한글 글꼴과 한국어 기본, 웹 빌드의 WebAssembly SIMD, 브라우저 하드웨어 H.264 인코더(WebCodecs) 내보내기와 BT.709 색 표기, Pixeling 디자인 토큰 입히기를 직접 커밋했습니다. 원작자 커밋 1,950개는 원래 이름 그대로입니다.
+MIT · Apache-2.0 오픈소스 영상 편집기 FilmCraft(Rust · WebAssembly)를 Pixeling 안에서 쓰도록 고친 판. 호스트 다리, 한글 글꼴과 한국어 기본, 웹 빌드의 WebAssembly SIMD, 브라우저 하드웨어 H.264 인코더(WebCodecs) 내보내기와 BT.709 색 표기, Pixeling 디자인 토큰 입히기를 직접 커밋했습니다. 원작자 커밋 1,953개는 원래 이름 그대로입니다.
 
 ### pixagent-outputs
 결과물 관리 모듈 · 2026-09-14 ~ 09-15 · 커밋 7 / 7
@@ -92,7 +92,7 @@ Pixeling Desktop을 밖에서 보고 지시하는 iPhone · Android 리모컨. A
 ### pixagent-discovery
 Discovery 웹앱 · 2026-09-15 ~ 10-22 · 커밋 82 / 82
 
-트렌딩 쇼츠 · 채널 요약 · 뉴스 · Instagram · TikTok 순위를 보는 독립 웹앱. 데스크톱 앱 안에 iframe으로 들어가 테마 메시지를 주고받고, 운영 DB를 전용 읽기 계정으로 조회하며, 공개 조회 API는 로그인 없이 공개 필드만 내보냅니다. Next.js, PostgreSQL, Turborepo, Playwright, WebdriverIO. 테스트 파일 339개.
+트렌딩 쇼츠 · 채널 요약 · 뉴스 · Instagram · TikTok 순위를 보는 독립 웹앱. 데스크톱 앱은 전용 Electron webview 로 열고(웹에 넣을 때는 iframe 계약으로 테마 메시지를 주고받음), 운영 DB를 전용 읽기 계정으로 조회하며, 공개 조회 API는 로그인 없이 공개 필드만 내보냅니다. Next.js, PostgreSQL, Turborepo, Playwright, WebdriverIO. 테스트 파일 339개.
 
 ### pixeling-operation
 Pixeling Operation · 2026-09-16 ~ 10-15 · 커밋 142 / 142
