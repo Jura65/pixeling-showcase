@@ -13,9 +13,9 @@
 - **Pixeling Desktop 규모** 화면 주소 74개 · 도구 25개 · AI 스킬 268개 · AI가 부르는 앱 도구 165개 · 바깥 연결 91곳 · 시험 파일 4,318개
 - **플랫폼** Windows, macOS(Apple Silicon · Intel), 웹, iPhone · Android
 
-**차례** — [01 데스크톱](#desktop) · [02 만드는 과정](#making) · [03 상영관](#cinema) · [04 독 · MAXING](#dock-maxing) · [05 AI · 연결](#ai) · [06 구 Pixeling](#old-pixeling) · [07 저장소 · 일하는 방식](#repositories)
+**차례** — [01 데스크톱](#desktop) · [02 만드는 과정](#making) · [03 상영관](#cinema) · [04 독 · MAXING](#dock-maxing) · [05 AI · 연결](#ai) · [06 조사 · 연구](#research) · [07 구 Pixeling](#old-pixeling) · [08 저장소 · 일하는 방식](#repositories)
 
-**상세 문서** — [Pixeling Desktop 전체 화면 · 기능](docs/desktop.md) · [AI · 스킬 268개 · 앱 도구 165개 · 연결 91곳](docs/ai.md) · [구 Pixeling 전체 작업](docs/pix.md) · [저장소 30개 하나씩](docs/repositories.md)
+**상세 문서** — [Pixeling Desktop 전체 화면 · 기능](docs/desktop.md) · [AI · 스킬 268개 · 앱 도구 165개 · 연결 91곳](docs/ai.md) · [조사 · 연구](docs/research.md) · [구 Pixeling 전체 작업](docs/pix.md) · [저장소 30개 하나씩](docs/repositories.md)
 
 <br>
 
@@ -104,6 +104,37 @@
 
 <br>
 
+### 실제 제작 녹화 — 2026년 10월 판
+
+데스크톱 랜딩(pixeling.io/desktop)에 쓴 실제 앱 녹화입니다. 재생이 아니라 실제로 AI를 돌려 만든 순간이고, 화면은 그때의 디자인(색 조합 '모래')입니다.
+
+<p align="center">
+  <img src="assets/landing/story_chat.webp" width="100%" alt="말 한 줄로 뉴욕 배경 3분 영화를 만드는 실제 대화">
+  <br><sub><b>그림 6</b> 「움직이는 롱폼 영상 만들어줘, 배경은 뉴욕으로, 이 여성분으로」 — AI가 영상 · 음성 서비스 문서를 직접 읽고, 장면을 만들고, 3분 1080p 영화 「THROUGH HER EYES」를 내레이션판 · 음악판 · 한국어 자막까지 완성(1.5배속)</sub>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/landing/story_editor.webp" alt="편집기에서 고치기"><br><sub><b>그림 7</b> 완성 영상을 편집기 타임라인에서 그대로 열어 고치기</sub></td>
+<td width="50%" valign="top"><img src="assets/landing/story_presets.webp" alt="프리셋으로 시작"><br><sub><b>그림 8</b> 프리셋 「(롱폼) 조선 야담 2」를 붙여 한 줄로 시작</sub></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><img src="assets/landing/shelf_publish.webp" alt="YouTube 업로드 예약"><br><sub><b>그림 9</b> YouTube 업로드 예약 — 제목 · 설명 · 해시태그를 AI가 영상을 보고 써 주고, 공개 시각을 고르기</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="20%" valign="top"><img src="assets/landing/shelf_presets.webp" alt="프리셋"><br><sub>프리셋</sub></td>
+<td width="20%" valign="top"><img src="assets/landing/shelf_outputs.webp" alt="결과물"><br><sub>결과물</sub></td>
+<td width="20%" valign="top"><img src="assets/landing/shelf_discovery.webp" alt="디스커버리"><br><sub>디스커버리</sub></td>
+<td width="20%" valign="top"><img src="assets/landing/shelf_operation.webp" alt="오퍼레이션"><br><sub>오퍼레이션</sub></td>
+<td width="20%" valign="top"><img src="assets/landing/shelf_office.webp" alt="픽셀링 오피스"><br><sub>픽셀링 오피스</sub></td>
+</tr>
+</table>
+
+<br>
+
 <a name="cinema"></a>
 <p align="center"><img src="assets/editorial/ch03.webp" width="100%" alt="03 Now showing — 상영관"></p>
 
@@ -111,21 +142,21 @@ Pixeling으로 만든 영상의 앞부분입니다(소리 없이 반복).
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/results/yadam.webp" alt="쌀 한 되의 거짓말"><br><sub><b>그림 6</b> 「쌀 한 되의 거짓말」 · (롱폼) 조선 야담 · 2분 52초 · 1920×1080</sub></td>
-<td width="50%" valign="top"><img src="assets/results/yadam2.webp" alt="귀신이 같은 외상값"><br><sub><b>그림 7</b> 「귀신이 같은 외상값」 · (롱폼) 조선 야담 2 · 2분 57초 · 1920×1080 · 31컷</sub></td>
+<td width="50%" valign="top"><img src="assets/results/yadam.webp" alt="쌀 한 되의 거짓말"><br><sub><b>그림 10</b> 「쌀 한 되의 거짓말」 · (롱폼) 조선 야담 · 2분 52초 · 1920×1080</sub></td>
+<td width="50%" valign="top"><img src="assets/results/yadam2.webp" alt="귀신이 같은 외상값"><br><sub><b>그림 11</b> 「귀신이 같은 외상값」 · (롱폼) 조선 야담 2 · 2분 57초 · 1920×1080 · 31컷</sub></td>
 </tr>
 <tr>
-<td valign="top"><img src="assets/results/film.webp" alt="THROUGH HER EYES — 뉴욕 여행 영화"><br><sub><b>그림 8</b> 「THROUGH HER EYES」 · 뉴욕 여행 영화 3분 · 1080p · 한국어 내레이션 · 음악 · 자막</sub></td>
-<td valign="top"><img src="assets/results/the_gap.webp" alt="틈 — 아홉째 장면"><br><sub><b>그림 9</b> 「틈(THE GAP)」 아홉째 장면 · 3분 영화 중 12초 · 장면 영상과 목소리를 Seedance 2.5로 함께 생성</sub></td>
+<td valign="top"><img src="assets/results/film.webp" alt="THROUGH HER EYES — 뉴욕 여행 영화"><br><sub><b>그림 12</b> 「THROUGH HER EYES」 · 뉴욕 여행 영화 3분 · 1080p · 한국어 내레이션 · 음악 · 자막</sub></td>
+<td valign="top"><img src="assets/results/the_gap.webp" alt="틈 — 아홉째 장면"><br><sub><b>그림 13</b> 「틈(THE GAP)」 아홉째 장면 · 3분 영화 중 12초 · 장면 영상과 목소리를 Seedance 2.5로 함께 생성</sub></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="25%" valign="top"><img src="assets/results/coffee.webp" alt="커피 머신한테 성질내면 생기는 일"><br><sub><b>그림 10</b> 3D 캐릭터 쇼츠 · 30초</sub></td>
-<td width="25%" valign="top"><img src="assets/results/chalkak.webp" alt="찰칵형 쇼츠"><br><sub><b>그림 11</b> 찰칵형 쇼츠 · 11초</sub></td>
-<td width="25%" valign="top"><img src="assets/results/geo.webp" alt="GeoGlobeTales 쇼츠"><br><sub><b>그림 12</b> 지도 이야기 쇼츠 · 1분 9초</sub></td>
-<td width="25%" valign="top"><img src="assets/results/movie.webp" alt="영화 해설 쇼츠"><br><sub><b>그림 13</b> 영화 해설 쇼츠 · 33초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/coffee.webp" alt="커피 머신한테 성질내면 생기는 일"><br><sub><b>그림 14</b> 3D 캐릭터 쇼츠 · 30초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/chalkak.webp" alt="찰칵형 쇼츠"><br><sub><b>그림 15</b> 찰칵형 쇼츠 · 11초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/geo.webp" alt="GeoGlobeTales 쇼츠"><br><sub><b>그림 16</b> 지도 이야기 쇼츠 · 1분 9초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/movie.webp" alt="영화 해설 쇼츠"><br><sub><b>그림 17</b> 영화 해설 쇼츠 · 33초</sub></td>
 </tr>
 </table>
 
@@ -187,8 +218,40 @@ Pixeling으로 만든 영상의 앞부분입니다(소리 없이 반복).
 
 <br>
 
+<a name="research"></a>
+<p align="center"><img src="assets/editorial/ch06.webp" width="100%" alt="06 What I studied — 조사 · 연구"></p>
+
+만들기 전에 먼저 뜯어보고 쟀습니다. AI 앱들이 대화 · 작업 기록 · 메모리 · 멀티 에이전트 · 컴퓨터 사용 · 권한을 어떻게 다루는지 직접 자료를 뽑고 조사해, 주제별 보고서와 검증 기록으로 남겼습니다(2026-10-26 ~ 11-26). 조사 원문은 다른 회사 제품의 정보를 담고 있어 공개하지 않고, 주제와 규모, 그리고 어느 기능의 설계로 이어졌는지만 적습니다.
+
+- **조사 노트 볼트(Obsidian)** 파일 5,385개 · 노트 1,356개, 18주제 총정리
+- **보관 묶음** 14갈래 · ZIP 40개(최신판 33개) · 파일 4,392개 · 573 MB, 묶음마다 SHA-256 보관 목록
+
+| 주제 | 무엇을 조사했나 | 이어진 곳 |
+|---|---|---|
+| 에이전트 작업 화면 | 채팅 화면 · 작업 타임라인, 대화 안 웹 작업 미리보기(카드 · 도킹 · 플로팅 · 소유권 · 중단 · 복구) | 대화의 작업 기록 카드, 라이브 뷰 독 |
+| 제어권 오버레이 | AI와 사람이 화면 제어를 주고받을 때의 표시와 전환 | 컴퓨터 사용의 화면 위 표시 · 넘겨받기 |
+| 입력 · 그림 도구 UX | 스케치(펜 · 글 · 도형 · 필압 · 되돌리기), 그림 편집 · 그림 뷰어, 답변 액션 · 대화 메뉴 | 입력창 스케치, 그림 크게 보기, 대화 제목 메뉴 |
+| 예약 · 자동화 | 예약 의도 · 시각 · 반복 · 하트비트 · 권한 · 스킬 연결 · 오류 | 예약 화면, 채팅방 예약 · 자동 이어가기 |
+| 16 GB PC 최적화 | 렌더링 · 상태 · 에이전트 부하 · 자원 관리 · 합성 측정, 개선 후보 P01–P14 · S01–S10 | 저사양 PC 성능 개선 묶음 |
+| 에이전트 메모리 3종 | 세 회사의 메모리 체계(추출 · 통합 · 검색 · 정정 · 망각 · 꿈꾸기 · 장기 메모리 · 압축) | 작업 메모리 화면, 독 설계의 기억 층 |
+| 멀티 에이전트 | 모델 자동 배정 · 하위 에이전트 생성 · 메시지 · 대기 · 슬롯 · 중단 · 복구 | 보조 AI, MAXING 역할 배정 |
+| 컴퓨터 사용 · 브라우저 | 컴퓨터 액션 · 브라우저 동작 28종 · 권한 · 인증 · 인계 · 취소 · 복구 · 다시 보기, 수용 시험 40개 · 상태 기계 | 컴퓨터 사용 도구 23개 |
+| 대량 영상 다운로드 | 실제 176개 URL 성공 스크립트 분석(yt-dlp · FFmpeg · 작업자 5 · 포맷 대체 · 검증), 수용 시험 25개 | 리스트업 · 링크 받기 모듈 |
+| 스킬 · 플러그인 | 스킬 원문 1,138개, 공식 스킬 · 플러그인 · 도구 정의, 수용 시험 24개 | 플러그인 16개 · 스킬 268개 |
+| 에이전트 알고리즘 | 계획 · 검증 · 문맥 관리 등 고급 알고리즘 정리 | MAXING 설계, 독 · 보조 AI |
+| 대화 목록 · 기록 로딩 | 긴 대화 목록과 기록을 빠르게 읽는 방법 | 독의 마지막 턴 읽기, 사이드바 로딩 |
+| AI 권한과 '모두 허용' | 세 제품의 권한 단계 · 자동 승인 범위 비교 | 권한 프로필, MAXING '모두 허용'의 경계 |
+| 업무형 에이전트 | 업무 기능 · 컴퓨터 사용 · 설치 스킬 · 도구 정의 | 픽셀링 오피스, 컴퓨터 사용 |
+| 생성 영상 · 복합 제작 | 생성 영상 플랫폼의 큐 · 에셋 · 협업 · 복구, 협업 · 영상 · 사무 복합 제작 | MAXING 복합 제작 설계, 3D 시네마 연결 |
+| CLI 에이전트 | Gemini · Grok CLI의 동작 · MCP 연결 · 복구 | Gemini · Grok 연결 다리 |
+| Pixeling 대 기준 앱 대조 | UI · 플랫폼 감사, 깊이 장부 167항목, 차이 목록(10-27 ~ 10-30) | 1.0대 기능 따라잡기 |
+
+자세한 내용은 [docs/research.md](docs/research.md)에 있습니다.
+
+<br>
+
 <a name="old-pixeling"></a>
-<p align="center"><img src="assets/editorial/ch06.webp" width="100%" alt="06 Where it started — 구 Pixeling"></p>
+<p align="center"><img src="assets/editorial/ch07.webp" width="100%" alt="07 Where it started — 구 Pixeling"></p>
 
 > 2025-12-31 ~ 2026-11-30 · 커밋 13,549개 (본인 11,571, 공동 개발자와 함께) · Tauri 데스크톱 릴리스 150번 · app.pixeling.io
 
@@ -220,7 +283,7 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 <br>
 
 <a name="repositories"></a>
-<p align="center"><img src="assets/editorial/ch07.webp" width="100%" alt="07 Thirty repositories — 저장소 30개 · 기술 · 일하는 방식"></p>
+<p align="center"><img src="assets/editorial/ch08.webp" width="100%" alt="08 Thirty repositories — 저장소 30개 · 기술 · 일하는 방식"></p>
 
 ### 저장소 30개
 
