@@ -8,7 +8,7 @@
 
 - **기간** 2026-01-13(첫 본인 커밋) ~ 2026-12-01
 - **저장소** 30개 — 코드는 비공개이고, 이 저장소에는 소개와 화면만 있습니다
-- **커밋** 본인 30,715개 — GitHub 에 푸시한 모든 가지 · 태그 · PR, 지운 가지까지(2026-12-01 18:18 기준, 기본 가지만은 29,228개) · 푸시 15,502번 · 가지 624개. 본인이 쓴 AI 코딩 에이전트의 커밋 포함, 함께한 개발자 · 오픈소스 원작자 · 자동화 봇의 커밋 제외
+- **커밋** 본인 30,947개 — GitHub 에 푸시한 모든 가지 · 태그 · PR, 지운 가지까지(2026-12-01 19:46 기준, 기본 가지만은 29,460개) · 푸시 15,506번 · 가지 624개. 본인이 쓴 AI 코딩 에이전트의 커밋 포함, 함께한 개발자 · 오픈소스 원작자 · 자동화 봇의 커밋 제외
 - **공개 릴리스** Pixeling Desktop 173번(GitHub 공개 기준 1.0.4 → 1.3.6), 구 Pixeling 데스크톱 150번(v0.1.0 → v26.0.62, 그중 본인 67번)
 - **Pixeling Desktop 규모**(2026-12-01 `main` 코드 기준) 화면 주소 74개 · 도구 25개 · AI 스킬 268개 · AI가 부르는 MCP 서버 7개(앱 도구 서버는 모드 넷) · 도구 165개 · 바깥 연결 91곳 · 시험 파일 4,332개
 - **플랫폼** Windows, macOS(Apple Silicon · Intel), 웹, iPhone · Android
@@ -29,7 +29,7 @@
 <a name="desktop"></a>
 <p align="center"><img src="assets/editorial/ch01.webp" width="100%" alt="01 The desktop studio — Pixeling Desktop"></p>
 
-> 2026-09-08 ~ 지금 · 커밋 13,939개 (본인 13,521) · 공개 릴리스 173번 · Windows, macOS
+> 2026-09-08 ~ 지금 · 커밋 13,943개 (본인 13,525) · 공개 릴리스 173번 · Windows, macOS
 
 만들고 싶은 영상을 말로 설명하면 AI가 사용자의 PC 작업 폴더에서 직접 만들고, 결과 영상은 대화 안에서 바로 재생됩니다. OpenAI · Claude · Gemini · Grok을 한 대화 화면에서 쓰고, 채널 규격은 프리셋으로 고정하고, 기획 · 제작 · 편집 · 게시 · 채널 운영까지 앱 하나에서 합니다.
 
@@ -299,7 +299,7 @@ AI가 만든 영상을 사람이 그 자리에서 고칠 수 있게 하려고, �
 | 05 | 기본 에디터 | `components/basic_editor` | 2026-09-28 · 11-02 | 215 (214) | 11-01 · 11-02 |
 | 06 | 요소분해 · 템플릿 리그 | 10-20에 지운 파일 60개 | 2026-10-18 · 10-20 | 101 (101) | 10-20 |
 | 07 | FilmCraft 개조판(Ezitor) | `pixeling-filmcraft` 가지 `pixeling` | 2026-10-16 | 10 (8) · 원작자 1,953 따로 | 10-16 넣고 10-20 걷어냄 |
-| 08 | Pixeling Studio(ve-native) | 저장소 `ve-native` | 2026-04-09 · 07-31 | 2,148 · 다른 작성자(git 이름 트렌드림) 228 | 07-31 멈춤 |
+| 08 | Pixeling Studio(ve-native) | 저장소 `ve-native` | 2026-04-09 · 07-31 | 2,376 — 모두 본인(그중 228개는 Mac mini 에서 git 이름 트렌드림으로 남은 것) | 07-31 멈춤 |
 
 <sub>커밋은 2026-12-01에 `git log --format='%an' -- <경로> | sort | uniq -c`로 센 값입니다(병합 커밋 포함, Pixeling Desktop 저장소는 c56610c1c). 본인에는 Jura65 · eho2887 · Antigravity 등 본인 계정과 에이전트의 커밋이 모두 들어 있고, 괄호는 그중 Jura65 계정입니다. 경로가 겹치는 커밋이 있어 줄을 더하지 않습니다.</sub>
 
@@ -387,7 +387,7 @@ FilmCraft는 ArtCraft 팀이 만든 오픈소스(MIT/Apache-2.0) 영상 편집�
 
 #### 08 · Pixeling Studio — Rust 네이티브 편집기 ve-native (2026.04 – 07)
 
-웹뷰로 감싼 웹 앱이 아니라 설치하는 네이티브 편집기를 목표로, Rust와 Slint로 처음부터 만들었습니다. 무거운 미디어 작업을 브라우저 밖으로 옮기고, 로그인 · 동기화 · 결제는 Pixeling 웹 플랫폼에 맡기는 구조였습니다. Rust 185,357줄, Slint 16,861줄. 커밋 2,376개 중 본인 커밋이 2,148개이고(Jura65 계정을 쓰기 전), 228개는 다른 작성자(git 이름 트렌드림)의 커밋입니다. 2026년 7월 31일 커밋에서 멈췄고, 멈춘 까닭은 저장소에 적혀 있지 않습니다.
+웹뷰로 감싼 웹 앱이 아니라 설치하는 네이티브 편집기를 목표로, Rust와 Slint로 처음부터 만들었습니다. 무거운 미디어 작업을 브라우저 밖으로 옮기고, 로그인 · 동기화 · 결제는 Pixeling 웹 플랫폼에 맡기는 구조였습니다. Rust 185,357줄, Slint 16,861줄. 커밋 2,376개 모두 본인 커밋입니다(Jura65 계정을 쓰기 전 — 그중 228개는 Mac mini 에서 git 이름 트렌드림으로 남은 것). 2026년 7월 31일 커밋에서 멈췄고, 멈춘 까닭은 저장소에 적혀 있지 않습니다.
 
 <p align="center"><img src="assets/editors/ve_native_timeline.webp" width="100%" alt="Pixeling Studio(ve-native) — 9:16 프로젝트의 영상 클립 둘, 오른쪽 속성 칸의 투명도 · 확대 키프레임, 아래 타임라인 도구 줄"></p>
 <p align="center"><sub><b>그림 E10</b> Pixeling Studio(ve-native). 왼쪽 도구 줄(템플릿 · 자막 · TTS · 군림보 · 대본 생성 · 장면 생성 · 영상화 · AI 도구), 미디어 패널, 9:16 미리보기, 투명도 · 확대 키프레임이 있는 속성 칸, 분할 · 슬립 · 슬라이드 · 스냅이 있는 타임라인. 2026-06-19에 저장소에 남긴 확인 화면입니다.</sub></p>
@@ -1417,7 +1417,7 @@ Codex 도크가 떨어져 나간 09-08 이후에도 pix 서버는 본인이 새 
 | 저장소 | 무엇 | 기간 | 커밋 (본인/전체) |
 |---|---|---|---:|
 | **Pixeling Desktop** | | | |
-| pixeling | 데스크톱 앱 본체 — Electron 호스트, 자체 화면, 프리셋 엔진, 설치본 · 업데이트, 클라우드 서비스 | 2026-09-08 ~ 12-01 | 13,521 / 13,939 |
+| pixeling | 데스크톱 앱 본체 — Electron 호스트, 자체 화면, 프리셋 엔진, 설치본 · 업데이트, 클라우드 서비스 | 2026-09-08 ~ 12-01 | 13,525 / 13,943 |
 | pixeling-claude | Claude 연결 다리 — 공식 Claude Code(stream-json)를 Codex App Server 모양으로 | 09-20 ~ 11-30 | 64 / 64 |
 | pixeling-gemini | Gemini 연결 다리 — Gemini CLI(ACP)를 Codex App Server 모양으로 | 09-19 ~ 11-29 | 75 / 75 |
 | pixeling-grok | Grok 연결 다리 — 공식 Grok Build(ACP)를 Codex App Server 모양으로 | 09-20 ~ 11-29 | 76 / 76 |
@@ -1433,14 +1433,14 @@ Codex 도크가 떨어져 나간 09-08 이후에도 pix 서버는 본인이 새 
 | pixeling-desktop-landing | 데스크톱 앱 소개 · 다운로드 랜딩(에디토리얼 판) | 10-15 ~ 10-19 | 52 / 52 |
 | pixeling-guide | 영상 가이드 북과 관리자 게시(pixeling.io/guide) | 11-24 ~ 11-30 | 18 / 18 |
 | pixeling-kakao-engine | 카톡 정리 엔진 — 단톡방 대화를 하루 정리본으로 | 10-07 ~ 11-26 | 28 / 28 |
-| pixeling-kakao-web | 카톡 정리 공개 범위 저장소(app.pixeling.io/kakao) | 10-07 ~ 11-30 | 4 / 582 |
-| pixeling-kakao-data | 카톡 정리 엔진이 만든 정리 결과 저장소(앱이 읽는 것만) | 10-07 ~ 12-01 | 3 / 616 |
+| pixeling-kakao-web | 카톡 정리 공개 범위 저장소(app.pixeling.io/kakao) | 10-07 ~ 11-30 | 4 / 583 |
+| pixeling-kakao-data | 카톡 정리 엔진이 만든 정리 결과 저장소(앱이 읽는 것만) | 10-07 ~ 12-01 | 3 / 617 |
 | pixeling-downloads | 자체 자료실 API 서버 | 10-02 | 6 / 6 |
 | pixagent-sources | 카톡 대화 → 가명화 · 마스킹 → LLM 증류 지식 색인 | 09-18 | 3 / 3 |
 | pixagent-billing | 독립 구독 · 결제 서비스 | 09-16 | 2 / 2 |
 | **구 Pixeling** | | | |
 | pix | 웹 플랫폼과 Tauri 데스크톱 모노레포 | 2025-12-31 ~ 2026-11-30 | 11,568 / 13,549 |
-| ve-native | Pixeling Studio — Rust + Slint 네이티브 영상 편집기 | 04-09 ~ 07-31 | 2,148 / 2,376 |
+| ve-native | Pixeling Studio — Rust + Slint 네이티브 영상 편집기 | 04-09 ~ 07-31 | 2,376 / 2,376 |
 | pixeling-qna | Notion 스타일 플로팅 QnA 챗봇 | 06-22 ~ 08-26 | 85 / 85 |
 | **브라우저 확장과 초기 실험** | | | |
 | pixgrok | 캐릭터 캐스팅 → Grok 이미지 · 영상 자동 생성 확장 | 01-11 ~ 05-28 | 113 / 172 |
@@ -1450,7 +1450,7 @@ Codex 도크가 떨어져 나간 09-08 이후에도 pix 서버는 본인이 새 
 | pixtagram | Instagram 영상 HD 다운로드 확장 | 04-14 | 1 / 1 |
 | finder | 밈 · 영상 검색 웹앱 | 01-13 ~ 01-21 | 35 / 35 |
 
-본인 커밋과 전체가 다른 곳은 함께한 개발자(pix 1,981 — dgk-dev 1,975 · jchuls 3 · 01-04 에 그쪽이 올린 Claude 이름 커밋 3), Mac mini 의 다른 작성자(ve-native — git 이름 '트렌드림' 228), 출발점이 된 다른 개발자의 확장(pixgrok), FilmCraft 원작자들(1,953), 자동화 봇과 다른 작성자(pixeling 418 — github-actions 406 · jchuls 12, pixeling-kakao-web · pixeling-kakao-data 의 정리본 자동 커밋)의 커밋입니다. 표는 기본 가지 기준이고, 모든 가지 · PR · 지운 가지까지 센 표는 docs/repositories.md 에 있습니다. 저장소마다 자세한 설명은 [docs/repositories.md](docs/repositories.md)에 있습니다.
+본인 커밋과 전체가 다른 곳은 함께한 개발자(pix 1,981 — dgk-dev 1,975 · jchuls 3 · 01-04 에 그쪽이 올린 Claude 이름 커밋 3), 출발점이 된 다른 개발자의 확장(pixgrok), FilmCraft 원작자들(1,953), 자동화 봇과 다른 작성자(pixeling 418 — github-actions 406 · jchuls 12, pixeling-kakao-web · pixeling-kakao-data 의 정리본 자동 커밋)의 커밋입니다. 표는 기본 가지 기준이고, 모든 가지 · PR · 지운 가지까지 센 표는 docs/repositories.md 에 있습니다. 저장소마다 자세한 설명은 [docs/repositories.md](docs/repositories.md)에 있습니다.
 
 ### 기술 스택
 
