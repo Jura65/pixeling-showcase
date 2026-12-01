@@ -62,12 +62,16 @@
 <td><img src="assets/screens/listup_light.webp" alt="리스트업"><br><sub><b>리스트업</b> — YouTube · TikTok · Instagram 공개 영상 수집</sub></td>
 </tr>
 <tr>
+<td><img src="assets/screens/presets_real.webp" alt="프리셋"><br><sub><b>프리셋</b> — 공식 · 공용 · 내 프리셋 156개, 고르면 새 채팅에 규격과 제작 방식이 들어감</sub></td>
+<td><img src="assets/screens/discovery_real.webp" alt="디스커버리"><br><sub><b>디스커버리</b> — 트렌딩 쇼츠 · 채널 · 커뮤니티 · 뉴스 · 급상승 검색어(내용은 가림)</sub></td>
+</tr>
+<tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/plugins_dark.webp"><img src="assets/screens/plugins_light.webp" alt="플러그인"></picture><br><sub><b>플러그인 · 스킬</b> — 네 AI가 함께 쓰는 플러그인 마켓</sub></td>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/settings_dark.webp"><img src="assets/screens/settings_light.webp" alt="설정"></picture><br><sub><b>설정 · 한눈에</b> — AI 연결, 저장 공간, 색 조합 12개</sub></td>
 </tr>
 </table>
 
-<sub>모든 화면은 2026-12-01 현재 디자인을 앱의 시험용 가짜 데이터로 띄워 찍었습니다. 화면 36가지 전부는 <a href="docs/desktop.md">docs/desktop.md</a>에 있습니다.</sub>
+<sub>화면은 2026-12-01 현재 디자인을 앱의 시험용 가짜 데이터로 띄워 찍었습니다. 프리셋 · 예약 · 디스커버리 · 오퍼레이션 네 화면은 로그인한 실제 개발 창(색 조합 '하늘')에서 찍었고, 남의 썸네일 · 채널 이름 · 글 제목은 흐리게 가렸습니다. 화면 40가지 전부는 <a href="docs/desktop.md">docs/desktop.md</a>에 있습니다.</sub>
 
 ### 화면과 기능
 

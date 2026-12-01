@@ -2,7 +2,7 @@
 
 [← 포트폴리오로](../README.md) · [AI · 스킬 · 연결](ai.md) · [구 Pixeling](pix.md) · [저장소 30개](repositories.md)
 
-말로 설명하면 영상이 만들어지는 Windows · macOS 데스크톱 앱입니다. 2026-09-08 첫 커밋, 2026-09-17 1.0.0 공개, 2026-11-30 1.3.6까지 공개 릴리스 173번을 냈습니다. 아래 화면은 모두 **2026-12-01 `main`의 현재 디자인**을 앱의 시험용 가짜 데이터로 띄워 찍은 것입니다(실제 사용자 자료 없음).
+말로 설명하면 영상이 만들어지는 Windows · macOS 데스크톱 앱입니다. 2026-09-08 첫 커밋, 2026-09-17 1.0.0 공개, 2026-11-30 1.3.6까지 공개 릴리스 173번을 냈습니다. 아래 화면은 **2026-12-01 `main`의 현재 디자인**을 앱의 시험용 가짜 데이터로 띄워 찍은 것입니다(실제 사용자 자료 없음). 프리셋 · 예약 · 디스커버리 · 오퍼레이션 네 화면은 로그인한 실제 개발 창(색 조합 '하늘')에서 찍었고, 남의 썸네일 · 채널 이름 · 글 제목은 흐리게 가렸습니다.
 
 **한눈에 보는 규모** (2026-12-01 코드 기준, 기계로 센 값)
 
@@ -35,6 +35,10 @@
 ### 만들기
 
 <table>
+<tr>
+<td width="50%"><img src="../assets/screens/presets_real.webp" alt="프리셋"><br><sub><b>프리셋</b> — 둘러보기 · 즐겨찾기 · 내 프리셋 · 공용 프리셋 · 픽셀링 프리셋, 공식 프리셋 미리보기</sub></td>
+<td width="50%"><img src="../assets/screens/schedules_real.webp" alt="예약"><br><sub><b>예약</b> — 영상 제작 · 카드뉴스 제작 · 프롬프트 · YouTube 업로드 예약</sub></td>
+</tr>
 <tr>
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/easy_dark.webp"><img src="../assets/screens/easy_light.webp" alt="기획실"></picture><br><sub><b>기획실</b> — 잘되는 쇼츠 하나로 기획안 3개, 디자인 268개</sub></td>
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/three_d_dark.webp"><img src="../assets/screens/three_d_light.webp" alt="3D 자동화"></picture><br><sub><b>3D 자동화</b> — AI가 Blender를 조작해 3D 쇼츠와 메이킹 영상</sub></td>
@@ -75,6 +79,10 @@
 <tr>
 <td><img src="../assets/screens/dashboard_light.webp" alt="현황"><br><sub><b>현황</b> — 끌어 놓는 위젯 10개</sub></td>
 <td><img src="../assets/screens/downloads_light.webp" alt="다운로드 자료"><br><sub><b>다운로드 자료</b> — 가이드 · 양식 · 링크 자료실</sub></td>
+</tr>
+<tr>
+<td><img src="../assets/screens/discovery_real.webp" alt="디스커버리"><br><sub><b>디스커버리</b> — 트렌딩 쇼츠 · 채널 · 카테고리 · 커뮤니티 · 뉴스 · SNS 트렌드(내용은 가림)</sub></td>
+<td><img src="../assets/screens/operation_real.webp" alt="오퍼레이션"><br><sub><b>오퍼레이션</b> — 작업 · 목표 · YouTube 성과 · 서비스 키 잔액을 한 작업 공간에</sub></td>
 </tr>
 <tr>
 <td><img src="../assets/screens/learning_light.webp" alt="픽셀러닝"><br><sub><b>픽셀러닝</b> — 강의 보기, 구간 재생, 강의 근거로 답하는 질문</sub></td>
