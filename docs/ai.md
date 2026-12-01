@@ -2,14 +2,14 @@
 
 [← 포트폴리오로](../README.md)
 
-Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화면에 묶고, 그 위에 Pixeling이 만든 플러그인 · 스킬 · 앱 도구를 똑같이 얹습니다. 아래 숫자는 2026-12-01 `main` 코드에서 기계적으로 센 값입니다.
+Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화면에 묶고, 그 위에 Pixeling이 만든 플러그인 · 스킬 · 앱 도구를 네 AI 모두에 얹습니다. 전달하는 방식은 AI마다 다르고, 앱 도구는 조건에 따라 실리는 것이 다릅니다(아래 '앱 도구' 절). 아래 숫자는 2026-12-01 `main` 코드에서 기계적으로 센 값입니다.
 
 | 무엇 | 수 |
 |---|---:|
 | 한 화면에서 쓰는 AI | 4곳 (OpenAI · Claude · Gemini · Grok) |
 | Pixeling 플러그인 | 16개 |
 | AI 스킬 | 268개 (플러그인 안 267개 + 앱이 직접 설치하는 1개) |
-| AI가 부를 수 있는 앱 도구(MCP) | 165개 |
+| AI가 부를 수 있는 앱 도구(MCP 서버 7개) | 165개 |
 | 코드가 연결하는 바깥 회사 · 서비스 · 자료원 | 91곳 |
 
 ## 네 AI를 잇는 방법
@@ -22,9 +22,9 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | Grok | Grok Build 로그인 | 연결 다리 **pixeling-grok**가 공식 Grok Build를 ACP로 띄웁니다. |
 
 - 모델 ID 앞머리(`claude:` · `gemini:` · `grok:`)와 대화 ID로 요청을 나눠 보내고, 대화 목록은 하나로 합칩니다. 다리는 공식 실행 파일을 고치지 않습니다.
-- **계정과 키**: ChatGPT 계정은 최대 50개, Claude · Grok 프로필은 회사마다 20개까지 둡니다. API 키는 Windows DPAPI · macOS 키체인 금고에만 두고, 평상시 요청에는 호스트가 키를 대신 붙여 화면에는 키 원문이 오지 않습니다.
+- **계정과 키**: ChatGPT 계정은 최대 50개, Claude · Grok 프로필은 회사마다 20개까지 둡니다. OpenAI 계정의 보관 사본은 Windows DPAPI · macOS 키체인 금고에 두고, 지금 쓰는 계정만 Codex의 `auth.json`에 둡니다. Claude · Grok 로그인은 각 공식 CLI가 두는 자리(프로필 폴더, macOS의 Claude는 키체인)에 그대로 둡니다. API 키도 같은 방식의 금고에 두고, 사용자가 켜면 개인 Google Drive에 암호화해 동기화합니다(기본 꺼짐). 평상시 요청에는 호스트가 키를 대신 붙여 화면에 키 원문을 보내지 않고, 사용자가 키 보기 · 수정을 고르거나 대화에서 자기 키를 보여 달라고 할 때만 원문을 꺼냅니다.
 - **사용 한도**: OpenAI는 5시간 · 주간 한도와 재설정 시각, Claude는 모델 턴을 쓰지 않는 사용량 조회로 같은 표시를 합니다.
-- **샌드박스와 승인**: 다른 AI의 셸 명령도 Codex 샌드박스에 넣어 작업 폴더 안에서만 돌리고, 읽기 전용 · 작업 폴더 · 승인 후 실행 · 전체 권한 네 단계로 나눕니다. 게시 · 삭제 · 설치 · 지출과 컴퓨터 조작은 앱이 따로 사람 확인을 받습니다. 대화마다 켜는 '나 대신 승인'도 있습니다.
+- **샌드박스와 승인**: 권한은 읽기 전용 · 작업 폴더 · 승인 후 실행 · 전체 권한 네 단계입니다. 다른 AI의 셸 명령은 작업 폴더 모드에서 Codex 샌드박스로 돌려 쓰기를 대화 폴더로 묶고 네트워크를 막습니다. 승인 후 실행 모드는 승인한 명령도 샌드박스 안에서 돌리고, 사람이 그 호출을 따로 허락했을 때만 밖에서 돌립니다. 전체 권한 모드는 샌드박스 없이 돌리고, 읽기 전용 모드는 셸 명령을 거절합니다. AI가 앱 단추를 누를 때 결제 단추는 누르지 않고, 지우기 · 밖으로 올리기 · 설치 같은 단추는 앱이 확인 카드로 따로 묻습니다. 컴퓨터 조작은 앱마다 사람이 정한 허락(항상 허용 · 묻기 · 막기)을 따릅니다. 사람이 권한을 넓게 맡긴 범위(전체 권한 모드에서 다른 대화 지우기, 승인한 YouTube 업로드의 마지막 저장 등)는 앱이 이어서 처리합니다. 대화마다 켜는 '나 대신 승인'도 있습니다.
 - **로컬 모델**: Ollama · LM Studio가 깔려 있으면 찾아서 보여 줍니다(대화 공급자로 쓰는 기능은 아직 없습니다).
 
 ## 플러그인 16개
@@ -422,12 +422,14 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 
 ## 앱 도구(MCP) 165개
 
-AI가 앱을 직접 다루도록 앱이 내주는 도구입니다. 한 대화에 165개가 한꺼번에 뜨지는 않고, 계정 권한 · 운영체제 · 열린 화면 · 허락 상태에 따라 필요한 것만 실립니다. OpenAI는 같은 기능을 App Server의 동적 도구로, 나머지 AI는 MCP 다리로 받습니다.
+AI가 앱을 직접 다루도록 앱이 내주는 도구입니다. 165개는 운영체제 · 턴 종류 · 연결 · 계정 권한마다 실리는 도구를 모두 합친 수이고, 한 대화에 한꺼번에 뜨지는 않습니다. 예를 들어 macOS는 화면 도우미가 없으면 컴퓨터 도구 가운데 웹 작업 도구만 받고, YouTube 게시 도구는 게시 전용 턴에만 실립니다. 앱 화면 · 컴퓨터 도구는 OpenAI가 App Server의 동적 도구로, 나머지 AI는 MCP 다리로 받습니다. 프리셋 도구는 OpenAI에도 별도 MCP 서버로 등록하고, 셸 도구 2개는 다리로 도는 AI에만 줍니다.
+
+도구는 MCP 서버 7개에서 나옵니다. 이 PC에서 도는 서버 6개(결과물 · 프리셋 · API 키 · 에디터 · 앱 도구 · 셸)와 원격 Pixeling 계정 서버(`pix_services`) 1개입니다. 앱 도구 서버(`pixagent_app`)는 기본 · YouTube Studio 전용(`--studio`) · Pixeling 계정 중계(`--pixeling`) · 강의 중계(`--learning`) 네 모드로 따로 띄웁니다.
 
 | 묶음 | 수 | 도구 |
 |---|---:|---|
 | 결과물 | 3 | `save_generated_media` `list_media_outputs` `get_output_download` |
-| 프리셋 | 1 | `pixeling_presets` — 안에서 프리셋 렌더 · 틀 렌더 · 초안 고치기 · 글꼴 등록 · 검증된 결과 찾기 등 15가지 작업을 고릅니다 |
+| 프리셋 | 1 | `pixeling_presets` — 바깥 동작 3개(상태 · 만들기 · 부르기) 가운데 '부르기'로 안쪽 도구 12개를 고릅니다: 엔진 도구 8개(프리셋 렌더 · 초안 고치기 · 글꼴 등록 · 글꼴 찾기 · 틀 초안 저장 · 틀 초안 되돌리기 · 틀 렌더 · 틀 찾기)와 공통 도구 4개(검증된 결과 찾기 · API 요구 · 내용 검토 · 소재 방식) |
 | 프리셋 에디터 | 4 | `editor_templates` `editor_validate` `editor_frame` `editor_render` |
 | API 키 | 15 | 키 목록 · 연결 상태 · 바깥 API 요청 · Kie 그림 올리기 · 결과 받기 · Typecast 목소리 복제 · Voicebox TTS, 키 저장 · 이름 변경 · 켜고 끄기 · 삭제 요청 등 관리 8개 |
 | 앱 조작 | 8 | `app_navigate` `app_state` `app_settings` `app_threads` `app_schedules` `app_start_chat` `app_projects` `app_ui` |
@@ -449,17 +451,19 @@ AI가 앱을 직접 다루도록 앱이 내주는 도구입니다. 한 대화에
 
 코드에서 이름과 쓰임을 확인한 연결처입니다. 쓰는 사람이 직접 연결하는 계정 · 키가 필요한 곳이 많습니다.
 
+세는 규칙: 회사 · 서비스 단위로 한 곳씩 셉니다. 한 회사의 여러 서비스는 한 곳입니다(Google의 Gemini · YouTube · Drive · News · 로그인 · Google Fonts · 보고서용 Google 호스트 라이브러리는 Google 한 곳, Cloudflare R2 · cdnjs는 Cloudflare 한 곳, TikTok · CapCut은 ByteDance 한 곳, Apple 로그인 · 공증은 Apple 한 곳). 기능 · 인프라 연결처 52곳 + 디스커버리 자료원 카탈로그 35칸에서 Google News 두 칸을 뺀 33곳 + 글꼴 배포처 6곳 = 91곳입니다. 중계 서비스 뒤의 모델 이름(Seedance · Suno 등), 이 PC에서 도는 로컬 모델, 앱에 넣어 둔 소재의 출처, 사용자가 직접 등록하는 API · MCP 서버는 세지 않았습니다.
+
 | 갈래 | 연결처 |
 |---|---|
 | AI 대화 · 모델 | OpenAI, Anthropic, Google Gemini, xAI, Hugging Face Hub(로컬 받아쓰기 · OCR · 배경 제거 · 깊이 지도 · TTS 모델), Qualcomm AI Hub(로컬 업스케일), TypeSafe JEV(소재 적합도 평가) |
 | 그림 · 영상 · 음악 생성 | Kie AI(Seedance · Suno 경로 포함), Higgsfield, fal.ai |
 | 목소리 · 받아쓰기 | ElevenLabs(TTS · 받아쓰기 · 음악), Typecast(TTS · 목소리 복제), Speechmatics, Microsoft Edge 음성 |
 | 게시 · SNS | YouTube(Data API · Studio 업로드), Meta(Instagram · Threads 게시, Instagram DM), TikTok 공개 목록, CapCut 초안 파일, 카카오(카톡 정리 · 오픈채팅 지원), 네이버(로그인), 쿠팡(제휴 콘텐츠) |
-| 찾기 · 자료 | NexLev, Google News, 법제처 국가법령정보(오피스 법령 확인), Pexels, Wikimedia Commons, Algolia(Hacker News), 이라스토야, 디스커버리 자료원 카탈로그 35칸(국내 커뮤니티 22곳, BBC · TechCrunch · Techmeme · ScienceAlert · Phys.org · Yahoo · Hacker News · SoraNews24 · Bored Panda · WeSmirch · Reddit 등 해외 11곳) |
+| 찾기 · 자료 | NexLev, Google News, 법제처 국가법령정보(오피스 법령 확인), Pexels, Wikimedia Commons, Algolia(Hacker News), 이라스토야, 디스커버리 자료원 카탈로그 35칸(Google News 국내 · 해외 2칸, 국내 커뮤니티 22곳, BBC · TechCrunch · Techmeme · ScienceAlert · Phys.org · Yahoo · Hacker News · SoraNews24 · Bored Panda · WeSmirch · Reddit 등 해외 11곳 — Reddit은 지금 멈춰 두어 수집에서 빠집니다) |
 | 3D | Blender, Roblox Studio, Poly Haven, MakeHuman Community, HuBMAP, NASA Blue Marble, Mesh2Motion, Internet Archive(자산 미러) |
 | 계정 · 결제 · 메일 | Google · 네이버 · Apple 로그인, PortOne(구독 결제), Resend(메일), Bunny Stream(강의 영상), Expo Push(폰 알림) |
 | 인프라 · 저장 | Google Drive(계정 연결 · 동기화), Cloudflare R2, Neon PostgreSQL, Vercel, Amazon S3(모델 파일), GitHub(플러그인 · 확장 · 도구 받기), npm Registry, PyPI 파일 배포처 |
-| 보고서 안 라이브러리 | jsDelivr, cdnjs, UNPKG, esm.sh, Plotly, Tailwind CDN, jQuery CDN |
+| 보고서 안 라이브러리 | jsDelivr, cdnjs, UNPKG, esm.sh, Plotly, Tailwind CDN, jQuery CDN, Google 호스트 라이브러리, Google Fonts(두 Google 출처는 Google 한 곳으로 셈) |
 | 배포 · 서명 | SSL.com eSigner(Windows 서명), Apple 공증 |
 | 글꼴 배포처 | G마켓, 카페24, 에스코어, LINE Seed, 우아한형제들, 경기도 |
 

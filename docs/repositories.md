@@ -4,15 +4,53 @@
 
 코드는 모두 비공개입니다. 커밋은 "본인 / 전체"로 적었습니다. 본인 커밋에는 본인이 쓴 AI 코딩 에이전트의 커밋이 들어 있고, 전체에는 함께한 개발자 · 오픈소스 원작자 · 자동화 봇의 커밋까지 들어 있습니다.
 
+<!-- all-branches:start -->
+**모든 가지까지 센 본인 커밋** — 2026-12-01 17:57 기준 · GitHub 에 푸시한 모든 가지 · 태그 · PR 머리, 지운 가지와 강제 푸시로 덮인 끝은 GitHub 활동 기록에서 되살려 셌습니다. 같은 변경이 리베이스 · 스쿼시로 두 번 잡힌 것을 빼면 약 29,587개입니다. 푸시 15,500번은 본인 계정 셋(eho2887 · eho28877-pixel · Jura65)의 저장소 활동 기록 수(가지 만들기 포함), 가지 624개는 활동 기록에 한 번이라도 나온 (저장소 × 가지 이름) 수입니다.
+
+| 저장소 | 기본 가지 본인 | 모든 가지 · PR · 지운 가지 본인 | 기본 가지 밖에만 있는 본인 커밋 |
+|---|---:|---:|---:|
+| pixeling | 13,513 | 13,776 | 263 |
+| pix | 11,568 | 12,485 | 917 |
+| ve-native | 2,148 | 2,403 | 255 |
+| pixeling-mobile | 478 | 478 | 0 |
+| pixagent-cloud | 181 | 195 | 14 |
+| pixeling-preset-editor | 162 | 162 | 0 |
+| pixeling-operation | 142 | 142 | 0 |
+| pixeling-plugins | 117 | 117 | 0 |
+| pixflow | 112 | 115 | 3 |
+| pixeling-qna | 85 | 114 | 29 |
+| pixgrok | 113 | 113 | 0 |
+| pixagent-discovery | 82 | 82 | 0 |
+| pixeling-gemini | 75 | 79 | 4 |
+| pixwhisk | 77 | 77 | 0 |
+| pixeling-grok | 76 | 76 | 0 |
+| pixeling-claude | 64 | 66 | 2 |
+| pixeling-monitor | 55 | 55 | 0 |
+| pixeling-desktop-landing | 52 | 52 | 0 |
+| finder | 35 | 35 | 0 |
+| pixeling-kakao-engine | 28 | 28 | 0 |
+| pixeling-guide | 18 | 18 | 0 |
+| pixeling-filmcraft | 10 | 10 | 0 |
+| pixagent-outputs | 7 | 7 | 0 |
+| pixeling-downloads | 6 | 6 | 0 |
+| pixeling-kakao-web | 4 | 4 | 0 |
+| pixagent-sources | 3 | 3 | 0 |
+| pixeling-kakao-data | 3 | 3 | 0 |
+| pixtok | 3 | 3 | 0 |
+| pixagent-billing | 2 | 2 | 0 |
+| pixtagram | 1 | 1 | 0 |
+| **합계(같은 커밋은 한 번)** | **29,220** | **30,707** | |
+<!-- all-branches:end -->
+
 ## Pixeling Desktop
 
 ### pixeling
-데스크톱 앱 본체 · 2026-09-08 ~ 12-01 · 커밋 13,328 / 13,755 · 공개 릴리스 173번
+데스크톱 앱 본체 · 2026-09-08 ~ 12-01 · 커밋 13,513 / 13,931 · 공개 릴리스 173번
 
 Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,296개.
 
 ### pixeling-claude · pixeling-gemini · pixeling-grok
-AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 74 · 76 (모두 본인)
+AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 75 · 76 (모두 본인)
 
 공식 Claude Code(stream-json), Gemini CLI(ACP), Grok Build(ACP)를 Codex App Server와 같은 JSON-RPC 모양으로 바꿔, Pixeling의 대화 화면 · 승인 카드 · 대화 목록을 그대로 쓰게 합니다. 공식 실행 파일은 고치지 않고 자식 프로세스로 띄우며, 로그인과 키는 각 회사의 공식 방식 그대로입니다. 각 회사의 이용 규정을 근거와 날짜로 README에 남기고 그 안에서 설계했습니다(예: Claude는 수정하지 않은 Claude Code에 사용자가 자기 구독으로 로그인). Pixeling 설치본은 다리를 고정 사본으로 싣고 저장소와 맞춥니다. Node.js, 실행 의존성 없음(Gemini는 CLI를 처음 연결할 때 고정 버전으로 받아 sha512 확인).
 
@@ -27,7 +65,7 @@ AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 74 · 76 (모두 본인)
 AI가 쓴 `project.json`을 쇼츠 영상으로 늘 똑같이 렌더하는 엔진 · CLI(`validate` · `frame` · `render` · `probe` · `sound`). 미리보기 · 출력 · AI 확인 프레임이 같은 순수 함수와 Skia(CanvasKit WASM)를 쓰고, 폰트는 sha256으로 고정, 한글 띄어쓰기 줄바꿈을 직접 구현, 문제는 JSON 경로와 한국어 문장으로 돌려줍니다. TypeScript, zod, ffmpeg. 골든 프레임 비교로 검증합니다.
 
 ### pixeling-filmcraft
-FilmCraft 개조판(Pixeling Ezitor) · 2026-10-16 · 커밋 13 / 1,963
+FilmCraft 개조판(Pixeling Ezitor) · 2026-10-16 · 커밋 10 / 1,963
 
 MIT · Apache-2.0 오픈소스 영상 편집기 FilmCraft(Rust · WebAssembly)를 Pixeling 안에서 쓰도록 고친 판. 호스트 다리, 한글 글꼴과 한국어 기본, 웹 빌드의 WebAssembly SIMD, 브라우저 하드웨어 H.264 인코더(WebCodecs) 내보내기와 BT.709 색 표기, Pixeling 디자인 토큰 입히기를 직접 커밋했습니다. 원작자 커밋 1,950개는 원래 이름 그대로입니다.
 
@@ -42,7 +80,7 @@ Pixeling Cloud · 2026-09-15 ~ 11-30 · 커밋 181 / 181
 데스크톱이 cloud.pixeling.io에서 여는 독립 개인 · 회사 파일 서비스. Cloud 웹 화면, API, Neon 스키마, 비공개 Cloudflare R2 연동을 갖고, 데스크톱 저장소와 코드 · 배포 · 데이터를 나누지 않습니다. Next.js, PostgreSQL, S3 API. 테스트 파일 200개.
 
 ### pixeling-mobile
-폰 앱 · 2026-10-22 ~ 11-30 · 커밋 471 / 471
+폰 앱 · 2026-10-22 ~ 11-30 · 커밋 478 / 478
 
 Pixeling Desktop을 밖에서 보고 지시하는 iPhone · Android 리모컨. AI 작업은 PC가 하고 폰은 지켜보고, 답하고, 멈추고, 결과물을 봅니다. PC와 연결하지 않았을 때는 폰 안의 데모 PC로 움직입니다. Expo(SDK 58) · Expo Router · React Native, `@expo/ui` SwiftUI · Liquid Glass · SF Symbols, 중계 서버를 통한 짝 맺기, EAS Update. App Store 1.0.0 이후 iOS · Android 1.0.5까지.
 
@@ -64,7 +102,7 @@ Pixeling Operation · 2026-09-16 ~ 10-15 · 커밋 142 / 142
 ### pixeling-desktop-landing
 데스크톱 랜딩 · 2026-10-15 ~ 10-19 · 커밋 52 / 52
 
-Pixeling Desktop을 소개하고 받게 하는 한 쪽짜리 사이트. 랜딩을 잡지 한 권처럼 짠 에디토리얼 판(표지 → 여는 글 · 차례 → 장 여섯 → 부록 셋 → 뒷표지 → 판권)과 "AI 티 금지" 목록을 계약으로 두었습니다. 앱 시연 영상과 Pixeling으로 만든 결과물 예시를 실었습니다. Next.js, Tailwind v4, Lenis.
+Pixeling Desktop을 소개하고 받게 하는 한 쪽짜리 사이트. 랜딩을 잡지 한 권처럼 짠 에디토리얼 판(표지 → 여는 글 · 차례 → 장 여섯 → 부록 셋 → 뒷표지 → 판권)과 "AI 티 금지" 목록을 계약으로 두었습니다. 앱 둘러보기 녹화(가짜 호스트 재연), Pixeling 프리셋으로 만든 결과물 예시, Codex Desktop 에서 만든 AI 영상 세 편(상영관)을 실었습니다. Next.js, Tailwind v4, Lenis.
 
 ### pixeling-guide
 가이드 북 · 2026-11-24 ~ 11-30 · 커밋 18 / 18
@@ -72,7 +110,7 @@ Pixeling Desktop을 소개하고 받게 하는 한 쪽짜리 사이트. 랜딩�
 pixeling.io/guide의 영상 가이드 북. 정적 웹과 한국어 자막 영상, 지정된 계정만 쓰는 관리자 게시(MP4 · ZIP 업로드, 제목 · 분류 · 설명 · 목차, 미리보기에서 표지 고르기), 서버가 매 요청 활성 계정 · 이메일 확인 · 세션 버전을 검증합니다.
 
 ### pixeling-kakao-engine · pixeling-kakao-web · pixeling-kakao-data
-카톡 정리 · 2026-10-07 ~ 12-01 · 커밋 28 / 28 · 4 / 578 · 3 / 611
+카톡 정리 · 2026-10-07 ~ 12-01 · 커밋 28 / 28 · 4 / 582 · 3 / 616
 
 맥에서 감시 · 추출한 카카오톡 단톡방 대화를 하루 단위로 나눠 공지 · 일정 / 핵심 팁 / Q&A / 자료 정리본으로 만드는 엔진(24시간 동작, Node.js 의존성 없음, 닫힌 날을 골라 정리 → 검사 → 저장). 개인정보 사진 · 문서는 넣지 않습니다. 엔진은 앱이 읽는 정리 결과를 비공개 저장소(kakao-data)에, 웹에 공개하는 범위(사람은 역할로만, 원문 · 실명 없음)만 공개 저장소(kakao-web)에 올리고, app.pixeling.io/kakao와 데스크톱의 카톡 정리 화면이 그것을 읽습니다. 두 저장소의 나머지 커밋은 엔진 봇의 자동 게시입니다.
 
@@ -94,7 +132,7 @@ pixeling.io/guide의 영상 가이드 북. 정적 웹과 한국어 자막 영상
 ## 구 Pixeling
 
 ### pix
-웹 플랫폼과 Tauri 데스크톱 · 2025-12-31 ~ 2026-11-30 · 커밋 11,571 / 13,549 · 공개 릴리스 150번
+웹 플랫폼과 Tauri 데스크톱 · 2025-12-31 ~ 2026-11-30 · 커밋 11,568 / 13,549 · 공개 릴리스 150번
 
 app.pixeling.io의 모노레포. 영상 제작 파이프라인(원테이크 · 롱투숏 1 · 2 · TC · 노래형 · 먹구리형 · 랭킹형 · 영화 · 드라마 쇼츠 · 프리미엄 롱폼), 커뮤니티(픽셀광장 · 수익인증), 커머스(픽셀마켓), 학습(Academy · RAG 워커), 피드백 로드맵, 관리자, Tauri 데스크톱 앱. 함께한 개발자와 만든 저장소입니다. 전체 작업은 [pix.md](pix.md).
 
