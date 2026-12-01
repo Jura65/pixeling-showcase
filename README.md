@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero_dark.webp">
-    <img src="assets/hero_light.webp" width="100%" alt="Pixeling — 말로 설명하면 영상이 만들어지는 AI 스튜디오. 현재 Pixeling Desktop 홈 화면">
-  </picture>
+  <img src="assets/editorial/cover.webp" width="100%" alt="Pixeling — Say it, and it becomes video. 말하면, 영상이 됩니다. 지금의 Pixeling Desktop 홈 화면">
 </p>
 
 # Pixeling 포트폴리오
@@ -16,7 +13,7 @@
 - **Pixeling Desktop 규모** 화면 주소 74개 · 도구 25개 · AI 스킬 268개 · AI가 부르는 앱 도구 165개 · 바깥 연결 91곳 · 시험 파일 4,318개
 - **플랫폼** Windows, macOS(Apple Silicon · Intel), 웹, iPhone · Android
 
-**바로 가기** — [Pixeling Desktop](#pixeling-desktop) · [독 · MAXING](#라이브-뷰-독과-maxing-모드--개발-중) · [AI · 스킬 · 연결](#ai-스킬과-연결) · [구 Pixeling](#구-pixeling--웹-플랫폼과-tauri-데스크톱) · [저장소 30개](#저장소-30개) · [기술 스택](#기술-스택)
+**차례** — [01 데스크톱](#desktop) · [02 만드는 과정](#making) · [03 상영관](#cinema) · [04 독 · MAXING](#dock-maxing) · [05 AI · 연결](#ai) · [06 구 Pixeling](#old-pixeling) · [07 저장소 · 일하는 방식](#repositories)
 
 **상세 문서** — [Pixeling Desktop 전체 화면 · 기능](docs/desktop.md) · [AI · 스킬 268개 · 앱 도구 165개 · 연결 91곳](docs/ai.md) · [구 Pixeling 전체 작업](docs/pix.md) · [저장소 30개 하나씩](docs/repositories.md)
 
@@ -29,20 +26,16 @@
 
 <br>
 
-## Pixeling Desktop
+<a name="desktop"></a>
+<p align="center"><img src="assets/editorial/ch01.webp" width="100%" alt="01 The desktop studio — Pixeling Desktop"></p>
 
 > 2026-09-08 ~ 지금 · 커밋 13,755개 (본인 13,328) · 공개 릴리스 173번 · Windows, macOS
 
 만들고 싶은 영상을 말로 설명하면 AI가 사용자의 PC 작업 폴더에서 직접 만들고, 결과 영상은 대화 안에서 바로 재생됩니다. OpenAI · Claude · Gemini · Grok을 한 대화 화면에서 쓰고, 채널 규격은 프리셋으로 고정하고, 기획 · 제작 · 편집 · 게시 · 채널 운영까지 앱 하나에서 합니다.
 
-<p align="center">
-  <img src="assets/demo/replay.webp" width="100%" alt="조선 야담 프리셋으로 2분 52초 영상을 만든 과정 — 프리셋 읽기, 장면 10개 나누기, 목소리, 장면 그림과 영상, 프리셋 렌더, 완성">
-  <br><sub>앱의 <b>만드는 과정 보기</b>. 실제로 만든 조선 야담 영상의 제작 과정을 AI 호출 없이 다시 재생합니다(1.4배속).</sub>
-</p>
-
 <table>
 <tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/home_dark.webp"><img src="assets/screens/home_light.webp" alt="홈"></picture><br><sub><b>홈</b> — 한 줄 요청, 최근 대화, 오늘 뜨는 영상</sub></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/home_dark.webp"><img src="assets/screens/home_light.webp" alt="홈"></picture><br><sub><b>홈</b> — 한 줄 요청, 최근 대화, 만드는 과정 보기 4편</sub></td>
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/conv_done_dark.webp"><img src="assets/screens/conv_done_light.webp" alt="완성"></picture><br><sub><b>완성</b> — 쓰인 프리셋 · AI · 목소리 · 영상 모델과 비용 출처</sub></td>
 </tr>
 <tr>
@@ -87,7 +80,64 @@
 
 화면마다 하는 일과 상태(출시 · 운영진 시험 · 개발 중)는 [docs/desktop.md](docs/desktop.md)에 하나씩 적었습니다.
 
-### 라이브 뷰 독과 MAXING 모드 — 개발 중
+<br>
+
+<a name="making"></a>
+<p align="center"><img src="assets/editorial/ch02.webp" width="100%" alt="02 Watch it being made — 만드는 과정 4편"></p>
+
+앱 홈의 **만드는 과정 보기**에 들어 있는 네 편입니다. 실제로 만든 영상의 제작 기록(부탁 → 프리셋 읽기 → 대본 · 장면 나누기 → 목소리 → 그림 · 영상 생성 → 렌더 · 검사 → 완성)을 AI 호출 없이 처음부터 다시 재생합니다. 아래는 2026-12-01 현재 디자인에서 '설명 없이 보기'로 끝까지 재생한 화면입니다(1.25배속).
+
+<p align="center">
+  <img src="assets/making/yadam.webp" width="100%" alt="쌀 한 되의 거짓말 — (롱폼) 조선 야담 프리셋으로 2분 52초 영상을 만든 과정">
+  <br><sub><b>그림 2</b> 「쌀 한 되의 거짓말」 · (롱폼) 조선 야담 · 2분 52초 · 1920×1080<br>부탁 “조선 야담 프리셋으로 ‘쌀 한 되의 거짓말’ 이야기 만들어 줘” → 대본을 장면 10개로 → Typecast 목소리 → 장면마다 그림을 그리고 kie.ai(Grok)로 움직임 → 프리셋으로 렌더 · 검사</sub>
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/making/chalkak.webp" alt="찰칵형 쇼츠를 만든 과정"><br><sub><b>그림 3</b> 「라이더를 불러 세운 군인의 뜻밖의 환영」 · 찰칵형(쇼츠) · 11초 · 1080×1920<br>제목 두 줄과 강조 문구 → ‘찰칵’ 순간에 강조 문구 → 바깥 API 없이 이 PC에서 렌더 · 검사</sub></td>
+<td width="33%" valign="top"><img src="assets/making/geo.webp" alt="GeoGlobeTales 쇼츠를 만든 과정"><br><sub><b>그림 4</b> 「트리스탄다쿠냐, 어쩌다 여기까지 왔을까요?」 · GeoGlobeTales 채널(쇼츠) · 1분 9초<br>대본을 한 줄 자막으로 → Typecast ‘준기’ 목소리 → 지도와 인물을 움직여 렌더</sub></td>
+<td width="33%" valign="top"><img src="assets/making/movie.webp" alt="영화 TTS+대사 쇼츠를 만든 과정"><br><sub><b>그림 5</b> 「가짜 왕이 외친 진짜 왕의 한마디」 · 영화 tts+대사(쇼츠) · 33초<br>영화 원본에서 구간 고르기 → 해설 목소리와 원래 대사 엮기 → 그래픽 카드로 60fps 굽기</sub></td>
+</tr>
+</table>
+
+<sub>프리셋 하나가 화면 규격 · 장면 짜임 · 목소리 · 자막 모양을 정해 두고, AI는 이야기만 채웁니다. 같은 프리셋에 주제만 바꾸면 같은 짜임의 다음 편이 나옵니다.</sub>
+
+<br>
+
+<a name="cinema"></a>
+<p align="center"><img src="assets/editorial/ch03.webp" width="100%" alt="03 Now showing — 상영관"></p>
+
+Pixeling으로 만든 영상의 앞부분입니다(소리 없이 반복).
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/results/yadam.webp" alt="쌀 한 되의 거짓말"><br><sub><b>그림 6</b> 「쌀 한 되의 거짓말」 · (롱폼) 조선 야담 · 2분 52초 · 1920×1080</sub></td>
+<td width="50%" valign="top"><img src="assets/results/yadam2.webp" alt="귀신이 같은 외상값"><br><sub><b>그림 7</b> 「귀신이 같은 외상값」 · (롱폼) 조선 야담 2 · 2분 57초 · 1920×1080 · 31컷</sub></td>
+</tr>
+<tr>
+<td valign="top"><img src="assets/results/film.webp" alt="THROUGH HER EYES — 뉴욕 여행 영화"><br><sub><b>그림 8</b> 「THROUGH HER EYES」 · 뉴욕 여행 영화 3분 · 1080p · 한국어 내레이션 · 음악 · 자막</sub></td>
+<td valign="top"><img src="assets/results/the_gap.webp" alt="틈 — 아홉째 장면"><br><sub><b>그림 9</b> 「틈(THE GAP)」 아홉째 장면 · 3분 영화 중 12초 · 장면 영상과 목소리를 Seedance 2.5로 함께 생성</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%" valign="top"><img src="assets/results/coffee.webp" alt="커피 머신한테 성질내면 생기는 일"><br><sub><b>그림 10</b> 3D 캐릭터 쇼츠 · 30초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/chalkak.webp" alt="찰칵형 쇼츠"><br><sub><b>그림 11</b> 찰칵형 쇼츠 · 11초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/geo.webp" alt="GeoGlobeTales 쇼츠"><br><sub><b>그림 12</b> 지도 이야기 쇼츠 · 1분 9초</sub></td>
+<td width="25%" valign="top"><img src="assets/results/movie.webp" alt="영화 해설 쇼츠"><br><sub><b>그림 13</b> 영화 해설 쇼츠 · 33초</sub></td>
+</tr>
+</table>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/pixie_faces_dark.webp"><img src="assets/brand/pixie_faces_light.webp" width="100%" alt="마스코트 픽시의 표정 — 반가워요, 아야!, 그만 눌러요, 흑흑"></picture>
+  <sub>마스코트 <b>픽시</b>. 홈 화면의 픽시를 누를 때마다 표정이 바뀌고, 한동안 두면 다시 웃습니다.</sub>
+</p>
+
+<br>
+
+<a name="dock-maxing"></a>
+<p align="center"><img src="assets/editorial/ch04.webp" width="100%" alt="04 Live view & MAXING — 개발 중인 두 기능"></p>
 
 두 기능 모두 개발 창 · 테스트판에서만 열려 있고 정식판에는 아직 내놓지 않았습니다.
 
@@ -103,7 +153,12 @@
 
 자세한 내용은 [docs/desktop.md](docs/desktop.md#라이브-뷰-독-개발-중)에 있습니다.
 
-### AI 스킬과 연결
+<br>
+
+<a name="ai"></a>
+<p align="center"><img src="assets/editorial/ch05.webp" width="100%" alt="05 Four AIs, one screen — AI · 스킬 · 연결"></p>
+
+### 숫자로 보는 AI 연결
 
 | 무엇 | 수 | 내용 |
 |---|---:|---|
@@ -130,25 +185,10 @@
 - **모르는 설정은 막기.** 앱이 사용자 프로필에 쓰는 파일(훅, MCP 등록, 프리셋 연결)은 정확한 모양으로만 알아보고, 알 수 없으면 보내기를 막습니다. 모양을 바꿀 때는 이전 릴리스에서 올라오는 업그레이드 시험을 함께 둡니다. 한 번의 업데이트 사고에서 얻은 규칙입니다.
 - **빠른 화면.** 직접 만든 화면(React 19 + Vite)은 메뉴 이동 27~37 ms, 첫 글자 표시 0.30초, Codex App Server 기동 140 ms였습니다(2026-09-23 측정).
 
-### 만든 영상
-
-Pixeling으로 만든 영상의 앞부분입니다.
-
-<table>
-<tr>
-<td width="28%" valign="top"><img src="assets/results/coffee.webp" alt="3D 캐릭터 쇼츠 — 커피 머신한테 성질내면 생기는 일"><br><sub>3D 캐릭터 쇼츠 (세로 1080×1920)</sub></td>
-<td width="72%" valign="top"><img src="assets/results/yadam.webp" alt="조선 야담 — 공식 프리셋"><br><sub>조선 야담 (공식 프리셋, 1920×1080)</sub><br><br><img src="assets/results/film.webp" alt="뉴욕 여행 영화"><br><sub>뉴욕 여행 영화 3분 (1080p, 한국어 자막)</sub></td>
-</tr>
-</table>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/pixie_faces_dark.webp"><img src="assets/brand/pixie_faces_light.webp" width="100%" alt="마스코트 픽시의 표정 — 반가워요, 아야!, 그만 눌러요, 흑흑"></picture>
-  <br><sub>마스코트 <b>픽시</b>. 홈 화면의 픽시를 누를 때마다 표정이 바뀌고, 한동안 두면 다시 웃습니다.</sub>
-</p>
-
 <br>
 
-## 구 Pixeling — 웹 플랫폼과 Tauri 데스크톱
+<a name="old-pixeling"></a>
+<p align="center"><img src="assets/editorial/ch06.webp" width="100%" alt="06 Where it started — 구 Pixeling"></p>
 
 > 2025-12-31 ~ 2026-11-30 · 커밋 13,549개 (본인 11,571, 공동 개발자와 함께) · Tauri 데스크톱 릴리스 150번 · app.pixeling.io
 
@@ -162,9 +202,7 @@ Pixeling의 첫 제품입니다. pnpm · Turborepo 모노레포 하나에 웹 �
 
 같은 시기에 만든 **Pixeling Studio**(Rust + Slint 네이티브 영상 편집기, 커밋 2,376개)와 **QnA 챗봇**(Notion 스타일 플로팅 챗봇)도 이 시기의 작업입니다. 전체 목록은 [docs/pix.md](docs/pix.md)에 있습니다.
 
-<br>
-
-## 브라우저 확장과 초기 실험
+### 브라우저 확장과 초기 실험
 
 > 2026-01 ~ 2026-05 · 저장소 6개
 
@@ -181,7 +219,10 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 
 <br>
 
-## 저장소 30개
+<a name="repositories"></a>
+<p align="center"><img src="assets/editorial/ch07.webp" width="100%" alt="07 Thirty repositories — 저장소 30개 · 기술 · 일하는 방식"></p>
+
+### 저장소 30개
 
 | 저장소 | 무엇 | 기간 | 커밋 (본인/전체) |
 |---|---|---|---:|
@@ -221,9 +262,7 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 
 본인 커밋과 전체가 다른 곳은 함께한 개발자(pix, ve-native), 출발점이 된 다른 개발자의 확장(pixgrok), FilmCraft 원작자들(pixeling-filmcraft), 정리본을 자동으로 올리는 봇(pixeling-kakao-web · pixeling-kakao-data · pixeling)의 커밋입니다. 저장소마다 자세한 설명은 [docs/repositories.md](docs/repositories.md)에 있습니다.
 
-<br>
-
-## 기술 스택
+### 기술 스택
 
 | 영역 | 쓴 것 |
 |---|---|
@@ -235,18 +274,14 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 | 결제 | PortOne V2, 카카오페이, PayPal |
 | 품질 · 배포 | node:test, Vitest, Playwright, Biome, GitHub Actions, 서명 카탈로그(ed25519), EAS Update |
 
-<br>
-
-## 일하는 방식
+### 일하는 방식
 
 - **AI 코딩 에이전트를 지휘해 만들었습니다.** Claude Code, Codex, Antigravity 같은 에이전트 여러 개를 동시에 돌리며 설계 · 구현 · 검토를 나눠 맡겼고, 한 모델이 만든 것은 다른 모델이 따로 확인하게 했습니다. 무엇을 만들고 언제 내보낼지는 직접 정했습니다. 커밋 기록에 에이전트 이름이 그대로 남아 있습니다.
 - **시험이 통과해도 실제 창에서 다시 봅니다.** 화면을 바꾸면 실제 개발 창을 띄워 열린 메뉴, 키보드, Escape, 좁은 창까지 확인합니다. 테스트 파일은 Pixeling Desktop 4,318개, 구 Pixeling 3,979개입니다.
 - **작업마다 기록을 남깁니다.** 작업 기록을 Obsidian 볼트에 남겨, 다음 작업과 다른 개발자가 그대로 이어받게 했습니다.
 - **사용자의 계정과 데이터를 먼저 지킵니다.** 키는 기기에만, 비밀 값은 화면 밖에, 모르는 설정은 막기 — 이 원칙을 코드와 시험으로 지켰습니다.
 
-<br>
-
-## 코드 열람
+### 코드 열람
 
 코드는 비공개 저장소에 있습니다. 확인이 필요하시면 GitHub로 연락해 주세요. 열람 권한을 드리겠습니다.
 

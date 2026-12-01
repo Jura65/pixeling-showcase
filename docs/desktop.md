@@ -19,7 +19,7 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/home_dark.webp"><img src="../assets/screens/home_light.webp" alt="홈"></picture><br><sub><b>홈</b> — 한 줄 요청, 최근 대화, 오늘 뜨는 영상</sub></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/home_dark.webp"><img src="../assets/screens/home_light.webp" alt="홈"></picture><br><sub><b>홈</b> — 한 줄 요청, 최근 대화, 만드는 과정 보기 4편</sub></td>
 <td width="50%"><img src="../assets/screens/tools_light.webp" alt="모든 도구"><br><sub><b>모든 도구</b> — 만들기 14 · 결과 · 자료 4 · 찾기 2 · 운영 2 · 배우기 3</sub></td>
 </tr>
 <tr>
@@ -31,6 +31,26 @@
 <td><img src="../assets/screens/computer_light.webp" alt="컴퓨터 사용"><br><sub><b>컴퓨터 사용</b> — AI가 PC의 다른 앱(Excel 등)을 조작</sub></td>
 </tr>
 </table>
+
+### 만드는 과정 보기 4편
+
+앱 홈의 **만드는 과정 보기**에 들어 있는 네 편입니다. 실제로 만든 영상의 제작 기록(부탁 → 프리셋 읽기 → 대본 · 장면 나누기 → 목소리 → 그림 · 영상 생성 → 렌더 · 검사 → 완성)을 AI 호출 없이 처음부터 다시 재생합니다. 아래는 2026-12-01 현재 디자인에서 '설명 없이 보기'로 끝까지 재생한 화면입니다(1.25배속).
+
+<p align="center">
+  <img src="../assets/making/yadam.webp" width="100%" alt="쌀 한 되의 거짓말 — (롱폼) 조선 야담 프리셋으로 2분 52초 영상을 만든 과정">
+  <br><sub><b>그림 2</b> 「쌀 한 되의 거짓말」 · (롱폼) 조선 야담 · 2분 52초 · 1920×1080<br>부탁 “조선 야담 프리셋으로 ‘쌀 한 되의 거짓말’ 이야기 만들어 줘” → 대본을 장면 10개로 → Typecast 목소리 → 장면마다 그림을 그리고 kie.ai(Grok)로 움직임 → 프리셋으로 렌더 · 검사</sub>
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="../assets/making/chalkak.webp" alt="찰칵형 쇼츠를 만든 과정"><br><sub><b>그림 3</b> 「라이더를 불러 세운 군인의 뜻밖의 환영」 · 찰칵형(쇼츠) · 11초 · 1080×1920<br>제목 두 줄과 강조 문구 → ‘찰칵’ 순간에 강조 문구 → 바깥 API 없이 이 PC에서 렌더 · 검사</sub></td>
+<td width="33%" valign="top"><img src="../assets/making/geo.webp" alt="GeoGlobeTales 쇼츠를 만든 과정"><br><sub><b>그림 4</b> 「트리스탄다쿠냐, 어쩌다 여기까지 왔을까요?」 · GeoGlobeTales 채널(쇼츠) · 1분 9초<br>대본을 한 줄 자막으로 → Typecast ‘준기’ 목소리 → 지도와 인물을 움직여 렌더</sub></td>
+<td width="33%" valign="top"><img src="../assets/making/movie.webp" alt="영화 TTS+대사 쇼츠를 만든 과정"><br><sub><b>그림 5</b> 「가짜 왕이 외친 진짜 왕의 한마디」 · 영화 tts+대사(쇼츠) · 33초<br>영화 원본에서 구간 고르기 → 해설 목소리와 원래 대사 엮기 → 그래픽 카드로 60fps 굽기</sub></td>
+</tr>
+</table>
+
+<sub>프리셋 하나가 화면 규격 · 장면 짜임 · 목소리 · 자막 모양을 정해 두고, AI는 이야기만 채웁니다. 같은 프리셋에 주제만 바꾸면 같은 짜임의 다음 편이 나옵니다.</sub>
+
 
 ### 만들기
 
