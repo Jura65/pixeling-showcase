@@ -1,0 +1,141 @@
+# 저장소 30개
+
+[← 포트폴리오로](../README.md)
+
+코드는 모두 비공개입니다. 커밋은 "본인 / 전체"로 적었습니다. 본인 커밋에는 본인이 쓴 AI 코딩 에이전트의 커밋이 들어 있고, 전체에는 함께한 개발자 · 오픈소스 원작자 · 자동화 봇의 커밋까지 들어 있습니다.
+
+## Pixeling Desktop
+
+### pixeling
+데스크톱 앱 본체 · 2026-09-08 ~ 12-01 · 커밋 13,328 / 13,755 · 공개 릴리스 173번
+
+Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,296개.
+
+### pixeling-claude · pixeling-gemini · pixeling-grok
+AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 74 · 76 (모두 본인)
+
+공식 Claude Code(stream-json), Gemini CLI(ACP), Grok Build(ACP)를 Codex App Server와 같은 JSON-RPC 모양으로 바꿔, Pixeling의 대화 화면 · 승인 카드 · 대화 목록을 그대로 쓰게 합니다. 공식 실행 파일은 고치지 않고 자식 프로세스로 띄우며, 로그인과 키는 각 회사의 공식 방식 그대로입니다. 각 회사의 이용 규정을 근거와 날짜로 README에 남기고 그 안에서 설계했습니다(예: Claude는 수정하지 않은 Claude Code에 사용자가 자기 구독으로 로그인). Pixeling 설치본은 다리를 고정 사본으로 싣고 저장소와 맞춥니다. Node.js, 실행 의존성 없음(Gemini는 CLI를 처음 연결할 때 고정 버전으로 받아 sha512 확인).
+
+### pixeling-plugins
+플러그인 마켓 · 2026-10-11 ~ 11-25 · 커밋 117 / 117
+
+플러그인 폴더 하나를 OpenAI(Codex) · Anthropic(Claude Code) · Google(Gemini CLI) · xAI(Grok Build) 네 AI가 같이 읽습니다. Google 공식 Gemini CLI 확장 목록도 만들어 함께 싣고, 데스크톱 앱은 커밋 하나를 고정 사본으로 실어 AI마다 로컬 마켓으로 등록합니다. 사용자는 앱의 플러그인 화면에서 설치 · 켜기 · 끄기 · 지우기를 합니다.
+
+### pixeling-preset-editor
+프리셋 렌더 엔진 · 2026-09-28 ~ 10-20 · 커밋 162 / 162
+
+AI가 쓴 `project.json`을 쇼츠 영상으로 늘 똑같이 렌더하는 엔진 · CLI(`validate` · `frame` · `render` · `probe` · `sound`). 미리보기 · 출력 · AI 확인 프레임이 같은 순수 함수와 Skia(CanvasKit WASM)를 쓰고, 폰트는 sha256으로 고정, 한글 띄어쓰기 줄바꿈을 직접 구현, 문제는 JSON 경로와 한국어 문장으로 돌려줍니다. TypeScript, zod, ffmpeg. 골든 프레임 비교로 검증합니다.
+
+### pixeling-filmcraft
+FilmCraft 개조판(Pixeling Ezitor) · 2026-10-16 · 커밋 13 / 1,963
+
+MIT · Apache-2.0 오픈소스 영상 편집기 FilmCraft(Rust · WebAssembly)를 Pixeling 안에서 쓰도록 고친 판. 호스트 다리, 한글 글꼴과 한국어 기본, 웹 빌드의 WebAssembly SIMD, 브라우저 하드웨어 H.264 인코더(WebCodecs) 내보내기와 BT.709 색 표기, Pixeling 디자인 토큰 입히기를 직접 커밋했습니다. 원작자 커밋 1,950개는 원래 이름 그대로입니다.
+
+### pixagent-outputs
+결과물 관리 모듈 · 2026-09-14 ~ 09-15 · 커밋 7 / 7
+
+영상 · 사진 추가(원본 보존 로컬 복사 · 중복 확인), 검색 · 분류 · 정렬, 한글 조합 입력 검색, 대표 프레임 · 썸네일 캐시(최대 256개 · 24 MiB), 작업 캘린더, 미리보기, 버전 충돌을 확인하는 이름 변경, 복원 가능한 휴지통, AI 결과물 등록용 로컬 MCP 도구, "만든 채팅 열기". 지금은 데스크톱 앱 안으로 옮겨졌습니다.
+
+### pixagent-cloud
+Pixeling Cloud · 2026-09-15 ~ 11-30 · 커밋 181 / 181
+
+데스크톱이 cloud.pixeling.io에서 여는 독립 개인 · 회사 파일 서비스. Cloud 웹 화면, API, Neon 스키마, 비공개 Cloudflare R2 연동을 갖고, 데스크톱 저장소와 코드 · 배포 · 데이터를 나누지 않습니다. Next.js, PostgreSQL, S3 API. 테스트 파일 200개.
+
+### pixeling-mobile
+폰 앱 · 2026-10-22 ~ 11-30 · 커밋 471 / 471
+
+Pixeling Desktop을 밖에서 보고 지시하는 iPhone · Android 리모컨. AI 작업은 PC가 하고 폰은 지켜보고, 답하고, 멈추고, 결과물을 봅니다. PC와 연결하지 않았을 때는 폰 안의 데모 PC로 움직입니다. Expo(SDK 58) · Expo Router · React Native, `@expo/ui` SwiftUI · Liquid Glass · SF Symbols, 중계 서버를 통한 짝 맺기, EAS Update. App Store 1.0.0 이후 iOS · Android 1.0.5까지.
+
+### pixeling-monitor
+운영 모니터 · 2026-09-25 ~ 11-02 · 커밋 55 / 55
+
+데스크톱 앱이 남기는 꼬리표 기록(시작 · 업데이트 · 오류)과 사용자가 보낸 진단 보고를 모아, 어느 플랫폼 · 어느 판에서 무엇이 막혔는지 봅니다. 개요(한 문장 판정, 플랫폼별 상태, 오류 추이), 이슈(영향 순 묶음), 흐름(앱 시작 · 판별 업데이트 단계별 퍼널), 릴리스 비교, 기록, 기기 이야기, 진단 보고 처리 상태. 기간 · 플랫폼 · 채널 · 이용자 거르개를 주소에 남기고 Ctrl+K로 진단 코드 · 기기를 찾습니다. Next.js, Drizzle, Neon, Recharts, shadcn/ui, Playwright.
+
+### pixagent-discovery
+Discovery 웹앱 · 2026-09-15 ~ 10-22 · 커밋 82 / 82
+
+트렌딩 쇼츠 · 채널 요약 · 뉴스 · Instagram · TikTok 순위를 보는 독립 웹앱. 데스크톱 앱 안에 iframe으로 들어가 테마 메시지를 주고받고, 운영 DB를 전용 읽기 계정으로 조회하며, 공개 조회 API는 로그인 없이 공개 필드만 내보냅니다. Next.js, PostgreSQL, Turborepo, Playwright, WebdriverIO. 테스트 파일 339개.
+
+### pixeling-operation
+Pixeling Operation · 2026-09-16 ~ 10-15 · 커밋 142 / 142
+
+온라인 사업의 작업 기록과 YouTube 공식 성과를 한곳에서 보는 독립 앱. 빈 작업 공간에서 시작해 예시 데이터는 골라서 엽니다. Tauri, Vite, PGlite, Google API.
+
+### pixeling-desktop-landing
+데스크톱 랜딩 · 2026-10-15 ~ 10-19 · 커밋 52 / 52
+
+Pixeling Desktop을 소개하고 받게 하는 한 쪽짜리 사이트. 랜딩을 잡지 한 권처럼 짠 에디토리얼 판(표지 → 여는 글 · 차례 → 장 여섯 → 부록 셋 → 뒷표지 → 판권)과 "AI 티 금지" 목록을 계약으로 두었습니다. 앱 시연 영상과 Pixeling으로 만든 결과물 예시를 실었습니다. Next.js, Tailwind v4, Lenis.
+
+### pixeling-guide
+가이드 북 · 2026-11-24 ~ 11-30 · 커밋 18 / 18
+
+pixeling.io/guide의 영상 가이드 북. 정적 웹과 한국어 자막 영상, 지정된 계정만 쓰는 관리자 게시(MP4 · ZIP 업로드, 제목 · 분류 · 설명 · 목차, 미리보기에서 표지 고르기), 서버가 매 요청 활성 계정 · 이메일 확인 · 세션 버전을 검증합니다.
+
+### pixeling-kakao-engine · pixeling-kakao-web · pixeling-kakao-data
+카톡 정리 · 2026-10-07 ~ 12-01 · 커밋 28 / 28 · 4 / 578 · 3 / 611
+
+맥에서 감시 · 추출한 카카오톡 단톡방 대화를 하루 단위로 나눠 공지 · 일정 / 핵심 팁 / Q&A / 자료 정리본으로 만드는 엔진(24시간 동작, Node.js 의존성 없음, 닫힌 날을 골라 정리 → 검사 → 저장). 개인정보 사진 · 문서는 넣지 않습니다. 엔진은 앱이 읽는 정리 결과를 비공개 저장소(kakao-data)에, 웹에 공개하는 범위(사람은 역할로만, 원문 · 실명 없음)만 공개 저장소(kakao-web)에 올리고, app.pixeling.io/kakao와 데스크톱의 카톡 정리 화면이 그것을 읽습니다. 두 저장소의 나머지 커밋은 엔진 봇의 자동 게시입니다.
+
+### pixeling-downloads
+자료실 서버 · 2026-10-02 · 커밋 6 / 6
+
+픽셀링 자체 자료실 화면이 쓰는 독립 API 서버. 화면 · 파일 선택 · 저장은 데스크톱 저장소에 두고, 이 저장소는 서버만 맡아 앱 출시와 배포를 나눴습니다. Node.js, Cloudflare R2(S3 API), Vercel.
+
+### pixagent-sources
+카톡 지식 색인 · 2026-09-18 · 커밋 3 / 3
+
+카카오톡 대화 내보내기를 정리 → 가명화 · 마스킹 → 묶음 → LLM 증류해 `knowledge/index.json`을 만들고, 앱은 그 파일만 읽어 결정 · 사실 · 질문답 · 할 일 · 원리 · 하이라이트를 보여 줍니다. 계약(필드 · 파일 모양)은 문서 하나가 단일 출처입니다. 예시 데이터는 모두 지어낸 것입니다.
+
+### pixagent-billing
+구독 · 결제 서비스 · 2026-09-16 · 커밋 2 / 2
+
+독립 구독 · 결제 서비스의 결제 코어와 개발 DB 기준선. 독립 Neon 프로젝트에 초기 스키마를 적용하고, 구독 상태 머신과 결제 트랜잭션을 구현했습니다. Next.js, Drizzle, PGlite 시험.
+
+## 구 Pixeling
+
+### pix
+웹 플랫폼과 Tauri 데스크톱 · 2025-12-31 ~ 2026-11-30 · 커밋 11,571 / 13,549 · 공개 릴리스 150번
+
+app.pixeling.io의 모노레포. 영상 제작 파이프라인(원테이크 · 롱투숏 1 · 2 · TC · 노래형 · 먹구리형 · 랭킹형 · 영화 · 드라마 쇼츠 · 프리미엄 롱폼), 커뮤니티(픽셀광장 · 수익인증), 커머스(픽셀마켓), 학습(Academy · RAG 워커), 피드백 로드맵, 관리자, Tauri 데스크톱 앱. 함께한 개발자와 만든 저장소입니다. 전체 작업은 [pix.md](pix.md).
+
+### ve-native
+Pixeling Studio · 2026-04-09 ~ 07-31 · 커밋 2,148 / 2,376
+
+웹뷰가 아닌 네이티브 데스크톱 영상 편집기. Rust(18만여 줄) + Slint, 무거운 미디어 작업을 브라우저 밖으로. 타임라인 정밀도 · 지원 번들 비식별 처리 같은 검증 스크립트를 셸 · Python으로 갖췄습니다.
+
+### pixeling-qna
+QnA 챗봇 · 2026-06-22 ~ 08-26 · 커밋 85 / 85
+
+메인 앱에 `/widget` 라우트를 iframe으로 띄우는 Notion 스타일 플로팅 QnA 챗봇. Next.js 16(App Router), React 19, TypeScript.
+
+## 브라우저 확장과 초기 실험
+
+### pixgrok
+PixGrok · 2026-01-11 ~ 05-28 · 커밋 113 / 172
+
+Pixeling 캐릭터 캐스팅 → Grok 이미지 · 영상 자동 생성 Chrome 확장(파이프라인 모드). 생성된 영상의 마지막 프레임을 다음 생성의 입력으로 이어 끊김 없는 영상을 만드는, 다른 개발자의 확장(Grok Imagine Loop Extension)에서 출발해 넓혔습니다.
+
+### pixwhisk
+PixWhisk · 2026-02-19 ~ 03-04 · 커밋 77 / 79
+
+대본 → AI 씬 분할 → Whisk 이미지 자동 생성 → 스토리보드 → PixGrok 연동 Chrome 확장.
+
+### pixflow
+PixFlow · 2026-03-05 ~ 05-28 · 커밋 112 / 112
+
+Google Flow에서 AI 이미지 생성 스토리보드를 자동화하는 Chrome 확장. 레퍼런스(그림체 · 캐릭터 · 전역 배경), 대본을 장면으로 나누는 분석(Gemini), Flow 이미지 자동 생성, HTML · JSON 내보내기. 테스트 파일 14개.
+
+### pixtok
+PixTok · 2026-03-11 ~ 04-14 · 커밋 3 / 3
+
+TikTok 페이지에서 접근 가능한 미디어를 개인 작업용으로 저장하는 확장(Vite). 웹 스토어 제출 문서까지 준비했습니다.
+
+### pixtagram
+Pixtagram · 2026-04-14 · 커밋 1 / 1
+
+인스타그램 릴스 · 영상 HD 원클릭 다운로드 Chrome 확장.
+
+### finder (원래 저장소 이름 `-`)
+밈 · 영상 검색 웹앱 · 2026-01-13 ~ 01-21 · 커밋 35 / 35
+
+Next.js, Prisma, NextAuth, Puppeteer(서버리스 Chromium), YouTube 자막 추출, Tesseract OCR, Gemini · Claude API로 밈과 영상을 찾는 웹앱. Vercel 배포까지 했습니다.
