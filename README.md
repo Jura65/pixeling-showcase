@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/timeline.png" width="100%" alt="Pixeling 작업 타임라인: 2025년 12월부터 2026년 12월까지 저장소 30개의 기간, 공개 릴리스 323번, 하루 커밋 수">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero_dark.webp">
+    <img src="assets/hero_light.webp" width="100%" alt="Pixeling — 말로 설명하면 영상이 만들어지는 AI 스튜디오. 현재 Pixeling Desktop 홈 화면">
+  </picture>
 </p>
 
 # Pixeling 포트폴리오
@@ -10,12 +13,19 @@
 - **저장소** 30개 — 코드는 비공개이고, 이 저장소에는 소개와 화면만 있습니다
 - **커밋** 본인 29,033개 — 본인이 쓴 AI 코딩 에이전트의 커밋 포함, 함께한 개발자 · 오픈소스 원작자 · 자동화 봇의 커밋 제외
 - **공개 릴리스** Pixeling Desktop 173번(1.0.0 → 1.3.6), 구 Pixeling 데스크톱 150번(v0.1.0 → v26.0.62)
+- **Pixeling Desktop 규모** 화면 주소 74개 · 도구 25개 · AI 스킬 268개 · AI가 부르는 앱 도구 165개 · 바깥 연결 91곳 · 시험 파일 4,318개
 - **플랫폼** Windows, macOS(Apple Silicon · Intel), 웹, iPhone · Android
-- **테스트 파일** Pixeling Desktop 4,296개, 구 Pixeling 3,979개
 
-**바로 가기** — [Pixeling Desktop](#pixeling-desktop) · [구 Pixeling](#구-pixeling--웹-플랫폼과-tauri-데스크톱) · [브라우저 확장과 초기 실험](#브라우저-확장과-초기-실험) · [저장소 30개](#저장소-30개) · [기술 스택](#기술-스택) · [일하는 방식](#일하는-방식)
+**바로 가기** — [Pixeling Desktop](#pixeling-desktop) · [독 · MAXING](#라이브-뷰-독과-maxing-모드--개발-중) · [AI · 스킬 · 연결](#ai-스킬과-연결) · [구 Pixeling](#구-pixeling--웹-플랫폼과-tauri-데스크톱) · [저장소 30개](#저장소-30개) · [기술 스택](#기술-스택)
 
-상세 문서 — [Pixeling Desktop 전체 기능](docs/desktop.md) · [구 Pixeling 전체 작업](docs/pix.md) · [저장소 30개 하나씩](docs/repositories.md)
+**상세 문서** — [Pixeling Desktop 전체 화면 · 기능](docs/desktop.md) · [AI · 스킬 268개 · 앱 도구 165개 · 연결 91곳](docs/ai.md) · [구 Pixeling 전체 작업](docs/pix.md) · [저장소 30개 하나씩](docs/repositories.md)
+
+<br>
+
+<p align="center">
+  <img src="assets/timeline.png" width="100%" alt="Pixeling 작업 타임라인: 2025년 12월부터 2026년 12월까지 저장소 30개의 기간, 공개 릴리스 323번, 하루 커밋 수">
+  <br><sub>1년의 기록. 클립은 저장소마다 첫 커밋부터 마지막 커밋까지, 파형은 하루 커밋 수입니다.</sub>
+</p>
 
 <br>
 
@@ -23,52 +33,83 @@
 
 > 2026-09-08 ~ 지금 · 커밋 13,755개 (본인 13,328) · 공개 릴리스 173번 · Windows, macOS
 
-만들고 싶은 영상을 말로 설명하면 AI가 사용자의 PC 작업 폴더에서 직접 만들고, 결과 영상은 대화 안에서 바로 재생됩니다. OpenAI · Claude · Gemini · Grok을 한 대화 화면에서 쓰고, 채널 규격은 프리셋으로 고정하고, 결과물 · 예약 · 채널 운영까지 앱 하나에서 합니다.
+만들고 싶은 영상을 말로 설명하면 AI가 사용자의 PC 작업 폴더에서 직접 만들고, 결과 영상은 대화 안에서 바로 재생됩니다. OpenAI · Claude · Gemini · Grok을 한 대화 화면에서 쓰고, 채널 규격은 프리셋으로 고정하고, 기획 · 제작 · 편집 · 게시 · 채널 운영까지 앱 하나에서 합니다.
 
 <p align="center">
-  <img src="assets/demo/make.webp" width="100%" alt="한 줄 요청으로 조선 야담 영상을 만들어 대화 안에서 재생하는 장면">
+  <img src="assets/demo/replay.webp" width="100%" alt="조선 야담 프리셋으로 2분 52초 영상을 만든 과정 — 프리셋 읽기, 장면 10개 나누기, 목소리, 장면 그림과 영상, 프리셋 렌더, 완성">
+  <br><sub>앱의 <b>만드는 과정 보기</b>. 실제로 만든 조선 야담 영상의 제작 과정을 AI 호출 없이 다시 재생합니다(1.4배속).</sub>
 </p>
 
 <table>
 <tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/home_dark.webp"><img src="assets/screens/home_light.webp" alt="홈 화면 — 무엇을 만들까요?"></picture><br><sub><b>홈</b> — 한 줄 요청으로 시작. 왼쪽에 만들기 · 찾기 · 운영 메뉴와 네 AI 선택</sub></td>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/conversation_dark.webp"><img src="assets/screens/conversation_light.webp" alt="대화 화면 — 만든 영상을 대화와 오른쪽 패널에서 재생"></picture><br><sub><b>대화</b> — 작업 과정과 결과 영상을 대화 안과 오른쪽 패널에서 바로 확인</sub></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/home_dark.webp"><img src="assets/screens/home_light.webp" alt="홈"></picture><br><sub><b>홈</b> — 한 줄 요청, 최근 대화, 오늘 뜨는 영상</sub></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/conv_done_dark.webp"><img src="assets/screens/conv_done_light.webp" alt="완성"></picture><br><sub><b>완성</b> — 쓰인 프리셋 · AI · 목소리 · 영상 모델과 비용 출처</sub></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/accounts_dark.webp"><img src="assets/screens/accounts_light.webp" alt="계정 설정 — 여러 계정과 사용 한도"></picture><br><sub><b>계정</b> — AI 계정 여러 개, 창마다 다른 계정, 사용 한도 표시</sub></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/commands_dark.webp"><img src="assets/screens/commands_light.webp" alt="입력창 명령 메뉴"></picture><br><sub><b>입력창</b> — <code>/</code> 명령과 스킬, <code>@</code> 파일 멘션, 작업 중 보낸 글은 대기열로</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/easy_dark.webp"><img src="assets/screens/easy_light.webp" alt="기획실"></picture><br><sub><b>기획실</b> — 잘되는 쇼츠 하나로 기획안 3개, 디자인 268개</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/three_d_dark.webp"><img src="assets/screens/three_d_light.webp" alt="3D 자동화"></picture><br><sub><b>3D 자동화</b> — AI가 Blender를 조작해 3D 쇼츠와 메이킹 영상</sub></td>
 </tr>
 <tr>
-<td><img src="assets/screens/outputs.webp" alt="결과물 화면"><br><sub><b>결과물</b> — 완성 영상과 파일을 검색 · 달력 · 프로젝트로 정리</sub></td>
-<td><img src="assets/screens/presets.webp" alt="프리셋 화면"><br><sub><b>프리셋</b> — 채널 규격과 제작 방식을 저장해 다시 쓰기</sub></td>
+<td><img src="assets/screens/link_make_light.webp" alt="원테이크"><br><sub><b>원테이크</b> — 링크 하나로 그 영상의 편집 구성을 읽어 제작</sub></td>
+<td><img src="assets/screens/song_light.webp" alt="노래형"><br><sub><b>노래형</b> — 원문 · 발음 · 뜻 가사 영상, 5개 언어판</sub></td>
 </tr>
 <tr>
-<td><img src="assets/screens/publish_meta.webp" alt="업로드 예약 — 제목과 설명"><br><sub><b>업로드 예약</b> — AI가 쓴 제목 · 설명 · 해시태그로 YouTube 예약 게시</sub></td>
-<td><img src="assets/screens/operation.webp" alt="오퍼레이션 화면"><br><sub><b>오퍼레이션</b> — 채널 운영 할 일과 수익 · 비용 관리</sub></td>
+<td><img src="assets/screens/design_books_light.webp" alt="픽셀링 오피스"><br><sub><b>픽셀링 오피스</b> — 말로 보고서 · 발표 · 표 · 카드뉴스 · 전자책</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/studio_dark.webp"><img src="assets/screens/studio_light.webp" alt="픽셀링 스튜디오"></picture><br><sub><b>픽셀링 스튜디오</b> — 타임라인 편집기, AI 편집</sub></td>
 </tr>
 <tr>
-<td><img src="assets/screens/discovery.webp" alt="디스커버리 화면"><br><sub><b>디스커버리</b> — 요즘 뜨는 쇼츠 · 채널 · 뉴스 · SNS 트렌드</sub></td>
-<td><img src="assets/screens/office.webp" alt="픽셀링 오피스 화면"><br><sub><b>픽셀링 오피스</b> — 말로 보고서 · 회의록 · 표 · 발표 자료 · 카드뉴스 만들기</sub></td>
+<td><img src="assets/screens/longform_light.webp" alt="유통 자동화"><br><sub><b>유통 자동화</b> — 해외 채널 새 영상을 한국어 · 지정 그림체로</sub></td>
+<td><img src="assets/screens/listup_light.webp" alt="리스트업"><br><sub><b>리스트업</b> — YouTube · TikTok · Instagram 공개 영상 수집</sub></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/listup_dark.webp"><img src="assets/screens/listup_light.webp" alt="리스트업 화면"></picture><br><sub><b>리스트업</b> — YouTube · TikTok · Instagram 공개 영상을 조건별로 모으기</sub></td>
-<td><img src="assets/screens/result.webp" alt="프리셋으로 만든 조선 야담 영상 결과"><br><sub><b>프리셋 결과</b> — 공식 프리셋으로 만든 2분 57초 1080p 영상</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/plugins_dark.webp"><img src="assets/screens/plugins_light.webp" alt="플러그인"></picture><br><sub><b>플러그인 · 스킬</b> — 네 AI가 함께 쓰는 플러그인 마켓</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/settings_dark.webp"><img src="assets/screens/settings_light.webp" alt="설정"></picture><br><sub><b>설정 · 한눈에</b> — AI 연결, 저장 공간, 색 조합 12개</sub></td>
 </tr>
 </table>
+
+<sub>모든 화면은 2026-12-01 현재 디자인을 앱의 시험용 가짜 데이터로 띄워 찍었습니다. 화면 36가지 전부는 <a href="docs/desktop.md">docs/desktop.md</a>에 있습니다.</sub>
 
 ### 화면과 기능
 
 | 묶음 | 화면 |
 |---|---|
-| 만들기 | 대화로 제작, 프리셋, 원테이크, 기획실, 노래형, 인별 사진형, 3D 자동화, 유통 자동화, 짜집기 자동화, 썸네일 편집기, SNS 이미지 만들기, 제휴 콘텐츠, 픽셀링 스튜디오(타임라인 편집기), 픽셀링 오피스, 예약 |
-| 결과 · 자료 | 결과물, 클라우드, 다운로드 자료, 메모리 |
-| 찾기 | 리스트업, 디스커버리 |
-| 운영 | 현황(위젯 대시보드), 오퍼레이션 |
-| 배우기 | 픽셀러닝(강의 보기와 강의 질문), 전자책 작업실, 카톡 정리 |
-| 대화와 AI | 네 AI 한 화면, 여러 계정 · 창마다 다른 계정, API 키 금고, 음성 채팅 · 받아쓰기, 컴퓨터 사용(AI가 PC 앱 조작), 여러 창 · 오른쪽 패널(파일 · 브라우저 · 터미널 · 바뀐 파일 · PDF · 오피스 문서), 플러그인, 프로젝트 자동화, 카드뉴스 SNS 게시, Instagram 자동화 DM |
-| 플랫폼 | 서명된 패치 업데이트, 폰 앱 연결, 운영 기록 · 진단 보고, 고객지원 화면, Pixeling 계정 |
+| 만들기 | 대화로 제작, 프리셋, 기획실, 원테이크, 노래형, 인별 사진형, 3D 자동화, 유통 자동화, 짜집기 자동화, 썸네일 편집기, 픽셀링 오피스(문서 · 발표 · 표 · PDF 도구 16개 · 회의록 · 화이트보드 · 전자책), 픽셀링 스튜디오, SNS 이미지 만들기, 제휴 콘텐츠, 예약, 프로젝트 자동화 |
+| 결과 · 자료 | 결과물, 클라우드(협업 공간 포함), 다운로드 자료, 메모리 |
+| 찾기 | 리스트업, 디스커버리, NexLev 검색, 명령 메뉴(`Ctrl+K`) |
+| 운영 | 현황(위젯 10개), 오퍼레이션, YouTube 게시, SNS 게시, Instagram 자동화 DM |
+| 배우기 | 픽셀러닝(강의 보기와 강의 근거 질문), 전자책 작업실, 카톡 정리, 가이드 북 |
+| 대화와 AI | 네 AI 한 화면, 여러 계정 · 창마다 다른 계정, API 키 금고, 음성 채팅 · 받아쓰기 · TTS, 컴퓨터 사용, 보조 AI, 곁가지 대화, 오른쪽 · 아래 패널 13종(파일 · 브라우저 · 터미널 · 바뀐 파일 · 계획 · 출처 · 결과물 · 프리셋 편집 등), 플러그인 · 스킬, 만드는 과정 보기 |
+| 플랫폼 | 서명된 패치 업데이트, 폰 앱 연결, 작은 창 · 빠른 대화 창 · 작업 관리자, 설정 22개 절, 운영 기록 · 진단 보고, 고객지원, Pixeling 계정 · 구독 |
 
-화면마다 하는 일은 [docs/desktop.md](docs/desktop.md)에 하나씩 적었습니다.
+화면마다 하는 일과 상태(출시 · 운영진 시험 · 개발 중)는 [docs/desktop.md](docs/desktop.md)에 하나씩 적었습니다.
+
+### 라이브 뷰 독과 MAXING 모드 — 개발 중
+
+두 기능 모두 개발 창 · 테스트판에서만 열려 있고 정식판에는 아직 내놓지 않았습니다.
+
+<table>
+<tr>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/dock_side6_dark.webp"><img src="assets/screens/dock_side6_light.webp" alt="라이브 뷰 독"></picture><br><sub><b>라이브 뷰 독</b> — 여러 대화와 보조 AI의 브라우저 · 창 · 터미널이 카드로 실시간으로</sub></td>
+<td width="50%"><img src="assets/screens/mx_cs14_light.webp" alt="MAXING 제작 기록"><br><sub><b>MAXING</b> — 회사가 다른 유료 AI 넷이 역할을 나눠 맡는 제작 기록(시험 데이터)</sub></td>
+</tr>
+</table>
+
+- **라이브 뷰 독**은 AI가 일하는 모습을 대화를 떠나지 않고 보는 오른쪽 패널입니다. 원천 13종을 호스트의 보기 중개자가 한 스트림으로 나눠 쓰고, 보이는 만큼만 찍으며(초점 5Hz · 타일 2Hz), 민감한 창은 프레임을 넘기기 전에 가립니다. 카드에 들어가서 말하기, 여러 대화에 한꺼번에 보내기, 결과 모으기, 되감기, 작업 녹화까지 있습니다. 측정 항목 129개짜리 벤치 도구를 함께 만들었습니다.
+- **MAXING 모드**는 서로 다른 회사의 유료 AI 둘 이상이 기획 · 대본 · 콘티를 나눠 맡고 서로 검토하는 제작 모드입니다. 지금은 기획부터 길이 어림(00–04단계)까지 실제 AI로 돌고, 촬영분 생성부터 납품(05–10단계)은 연결하는 중입니다. 매 유료 호출 전 재확인, 남은 단계의 최악 비용 계산, 영수증으로 같은 조각을 두 번 사지 않기, 사람만 올릴 수 있는 지출 상한을 먼저 만들었습니다. 설계 원문 17편, 확인 카드 34종.
+
+자세한 내용은 [docs/desktop.md](docs/desktop.md#라이브-뷰-독-개발-중)에 있습니다.
+
+### AI 스킬과 연결
+
+| 무엇 | 수 | 내용 |
+|---|---:|---|
+| AI | 4곳 | OpenAI(Codex App Server), Claude · Gemini · Grok(직접 만든 연결 다리) |
+| 플러그인 | 16개 | 디자인, 개발, 성장, 자비스(앱 · 컴퓨터 조작), 오피스, 전문 분야, 생산성, UI 디자인, 영상, 글쓰기 등 — 네 AI가 같은 플러그인을 씁니다 |
+| AI 스킬 | 268개 | 쇼츠 기획, 자막 다듬기, 썸네일, 채널 성장, 문서 · 표 · 발표, 번역 · 교정, 코드 검토, 금융 · 연구 등 |
+| 앱 도구(MCP) | 165개 | 결과물 · 프리셋 · 에디터, 앱 조작, 오피스 디자인, 스튜디오 편집, Blender, 컴퓨터 사용, YouTube 게시, Pixeling 계정 |
+| 바깥 연결 | 91곳 | 생성 AI · 목소리 · 받아쓰기, YouTube · Instagram · Threads, 스톡 · 뉴스 · 커뮤니티 자료원, 3D 자산, 결제 · 메일 · 인프라 |
+
+전체 목록은 [docs/ai.md](docs/ai.md)에 하나도 빼지 않고 적었습니다.
 
 ### 구조
 
@@ -76,10 +117,12 @@
 
 ### 풀어낸 문제
 
-- **네 AI를 한 화면에.** Claude Code · Gemini CLI · Grok Build 같은 공식 CLI를 Codex App Server와 같은 JSON-RPC 모양으로 바꾸는 연결 다리 3종을 따로 만들었습니다. 그래서 대화 화면, 승인 카드, 대화 목록을 네 AI가 함께 씁니다. 다리는 공식 실행 파일을 고치지 않고 자식 프로세스로 띄우며, 로그인과 키는 각 회사의 공식 방식 그대로 씁니다.
+- **네 AI를 한 화면에.** Claude Code · Gemini CLI · Grok Build 같은 공식 CLI를 Codex App Server와 같은 JSON-RPC 모양으로 바꾸는 연결 다리 3종을 따로 만들었습니다. 그래서 대화 화면, 승인 카드, 대화 목록, 플러그인 16개와 앱 도구 165개를 네 AI가 함께 씁니다. 다리는 공식 실행 파일을 고치지 않고 자식 프로세스로 띄우며, 로그인과 키는 각 회사의 공식 방식 그대로 씁니다.
 - **계정과 키는 그 PC에만.** AI 계정 로그인 정보와 API 키는 Windows DPAPI · macOS 키체인 금고에만 두고 서버로 보내지 않습니다. 토큰 원문은 화면(renderer)에 오지 않고, 다른 AI가 부르는 셸 명령은 Codex 샌드박스에 가둬 대화의 작업 폴더 안에서만 돕니다.
 - **늘 똑같이 나오는 렌더.** 프리셋 렌더 엔진은 `frame = render(project, t)` 순수 함수 하나로 미리보기 · 출력 · AI 확인 프레임을 같은 Skia(CanvasKit WASM)로 그립니다. 폰트는 sha256으로 고정해 Windows와 macOS에서 픽셀이 같고, 한글은 띄어쓰기 기준 줄바꿈을 직접 구현했습니다. 검증 오류는 AI가 바로 고칠 수 있게 JSON 경로와 문장으로 돌려줍니다.
-- **가벼운 업데이트, 한 번의 릴리스.** ed25519로 서명한 카탈로그와 파일별 sha256 매니페스트로 바뀐 파일만 받습니다. Windows 연속 12번 업데이트의 중앙값은 3.4 MB로, 설치 파일(468.7 MB)의 0.7%였습니다(2026-09-23 측정). 태그 하나를 올리면 CI가 검증, macOS 두 판 빌드 · 서명 · 공증, Windows Authenticode 서명 빌드까지 같은 릴리스로 게시합니다. 출시 첫 주에는 7일 동안 105번을 내보냈습니다.
+- **AI가 일하는 모습을 실시간으로.** 독의 보기 중개자는 같은 원천을 여러 창이 볼 때 실제 스트림을 하나로 나눠 쓰고, 보이는 등급(칩 · 줄 · 타일 · 초점)만큼만 찍습니다. 플레이어를 별도 출처 · Worker로 띄워 플레이어가 죽어도 대화는 살아 있게 했습니다.
+- **유료 AI 여럿을 돈 사고 없이.** MAXING은 유료 호출마다 의도 → 송신 → 결과를 장부에 적고 받은 답을 영수증 파일로 따로 남겨, 앱이 꺼지거나 저장이 실패해도 같은 조각을 두 번 사지 않습니다.
+- **가벼운 업데이트, 한 번의 릴리스.** ed25519로 서명한 카탈로그와 파일별 sha256 매니페스트로 바뀐 파일만 받습니다. Windows 연속 12번 업데이트의 중앙값은 3.4 MB로, 설치 파일(468.7 MB)의 0.7%였습니다(2026-09-23 측정). 태그 하나를 올리면 CI가 검증, macOS 두 판 빌드 · 서명 · 공증, Windows 서명 빌드까지 같은 릴리스로 게시합니다. 출시 첫 주에는 7일 동안 105번을 내보냈습니다.
 - **모르는 설정은 막기.** 앱이 사용자 프로필에 쓰는 파일(훅, MCP 등록, 프리셋 연결)은 정확한 모양으로만 알아보고, 알 수 없으면 보내기를 막습니다. 모양을 바꿀 때는 이전 릴리스에서 올라오는 업그레이드 시험을 함께 둡니다. 한 번의 업데이트 사고에서 얻은 규칙입니다.
 - **빠른 화면.** 직접 만든 화면(React 19 + Vite)은 메뉴 이동 27~37 ms, 첫 글자 표시 0.30초, Codex App Server 기동 140 ms였습니다(2026-09-23 측정).
 
@@ -89,9 +132,8 @@ Pixeling으로 만든 영상의 앞부분입니다.
 
 <table>
 <tr>
-<td width="24%" valign="top"><img src="assets/results/coffee.webp" alt="3D 캐릭터 쇼츠 — 커피 머신한테 성질내면 생기는 일"><br><sub>3D 캐릭터 쇼츠 (세로 1080×1920)</sub></td>
-<td width="38%" valign="top"><img src="assets/results/yadam.webp" alt="조선 야담 — 공식 프리셋"><br><sub>조선 야담 (공식 프리셋, 1920×1080)</sub><br><br><img src="assets/results/film.webp" alt="뉴욕 여행 영화"><br><sub>뉴욕 여행 영화 3분 (1080p, 한국어 자막)</sub></td>
-<td width="38%" valign="top"><img src="assets/demo/presets.webp" alt="프리셋을 골라 바로 시작하는 장면"><br><sub>공식 프리셋을 골라 새 채팅으로 시작</sub></td>
+<td width="28%" valign="top"><img src="assets/results/coffee.webp" alt="3D 캐릭터 쇼츠 — 커피 머신한테 성질내면 생기는 일"><br><sub>3D 캐릭터 쇼츠 (세로 1080×1920)</sub></td>
+<td width="72%" valign="top"><img src="assets/results/yadam.webp" alt="조선 야담 — 공식 프리셋"><br><sub>조선 야담 (공식 프리셋, 1920×1080)</sub><br><br><img src="assets/results/film.webp" alt="뉴욕 여행 영화"><br><sub>뉴욕 여행 영화 3분 (1080p, 한국어 자막)</sub></td>
 </tr>
 </table>
 
@@ -185,7 +227,7 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 | 화면 | React 19, TypeScript, Vite 8, Tailwind CSS v4, Radix UI · shadcn/ui, Apps SDK UI, Expo(React Native) · SwiftUI(`@expo/ui`) |
 | 웹 · 서버 | Next.js, pnpm · Turborepo, better-auth, Drizzle, PostgreSQL(Neon), Cloudflare R2, Upstash, Vercel, Python 영상 처리 서버 |
 | AI | Codex App Server, Claude Code, Gemini CLI, Grok Build, ACP · JSON-RPC, MCP, Vercel AI Gateway, Gemini, Deepgram, Groq Whisper, ElevenLabs, Typecast |
-| 영상 | ffmpeg, CanvasKit(Skia WASM), WebCodecs, Blender 자동화, CapCut 내보내기 |
+| 영상 | ffmpeg, CanvasKit(Skia WASM), WebCodecs, Blender 자동화, Roblox Studio, CapCut 내보내기 |
 | 결제 | PortOne V2, 카카오페이, PayPal |
 | 품질 · 배포 | node:test, Vitest, Playwright, Biome, GitHub Actions, 서명 카탈로그(ed25519), EAS Update |
 
@@ -193,8 +235,8 @@ PixGrok, PixWhisk(대본 → AI 씬 분할 → Whisk 이미지 → 스토리보�
 
 ## 일하는 방식
 
-- **AI 코딩 에이전트를 지휘해 만들었습니다.** Claude Code, Codex, Antigravity 같은 에이전트 여러 개를 동시에 돌리며 설계 · 구현 · 검토를 나눠 맡겼고, 무엇을 만들고 언제 내보낼지는 직접 정했습니다. 커밋 기록에 에이전트 이름이 그대로 남아 있습니다.
-- **시험이 통과해도 실제 창에서 다시 봅니다.** 화면을 바꾸면 실제 개발 창을 띄워 열린 메뉴, 키보드, Escape, 좁은 창까지 확인합니다. 테스트 파일은 Pixeling Desktop 4,296개, 구 Pixeling 3,979개입니다.
+- **AI 코딩 에이전트를 지휘해 만들었습니다.** Claude Code, Codex, Antigravity 같은 에이전트 여러 개를 동시에 돌리며 설계 · 구현 · 검토를 나눠 맡겼고, 한 모델이 만든 것은 다른 모델이 따로 확인하게 했습니다. 무엇을 만들고 언제 내보낼지는 직접 정했습니다. 커밋 기록에 에이전트 이름이 그대로 남아 있습니다.
+- **시험이 통과해도 실제 창에서 다시 봅니다.** 화면을 바꾸면 실제 개발 창을 띄워 열린 메뉴, 키보드, Escape, 좁은 창까지 확인합니다. 테스트 파일은 Pixeling Desktop 4,318개, 구 Pixeling 3,979개입니다.
 - **작업마다 기록을 남깁니다.** 작업 기록을 Obsidian 볼트에 남겨, 다음 작업과 다른 개발자가 그대로 이어받게 했습니다.
 - **사용자의 계정과 데이터를 먼저 지킵니다.** 키는 기기에만, 비밀 값은 화면 밖에, 모르는 설정은 막기 — 이 원칙을 코드와 시험으로 지켰습니다.
 
