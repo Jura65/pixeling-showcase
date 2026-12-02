@@ -50,7 +50,7 @@
 Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,332개.
 
 ### pixeling-claude · pixeling-gemini · pixeling-grok
-AI 연결 다리 · 2026-09-19 ~ 11-30 · 커밋 64 · 75 · 76 (모두 본인)
+AI 연결 다리 · 2026-09-19 ~ 12-01 · 커밋 64 · 75 · 76 (모두 본인)
 
 공식 Claude Code(stream-json), Gemini CLI(ACP), Grok Build(ACP)를 Codex App Server와 같은 JSON-RPC 모양으로 바꿔, Pixeling의 대화 화면 · 승인 카드 · 대화 목록을 그대로 쓰게 합니다. 공식 실행 파일은 고치지 않고 자식 프로세스로 띄우며, 로그인과 키는 각 회사의 공식 방식 그대로입니다. 각 회사의 이용 규정을 근거와 날짜로 README에 남기고 그 안에서 설계했습니다(예: Claude는 수정하지 않은 Claude Code에 사용자가 자기 구독으로 로그인). Pixeling 설치본은 다리를 고정 사본으로 싣고 저장소와 맞춥니다. Node.js, 실행 의존성 없음(Gemini는 CLI를 처음 연결할 때 고정 버전으로 받아 sha512 확인).
 
@@ -80,7 +80,7 @@ Pixeling Cloud · 2026-09-15 ~ 11-30 · 커밋 181 / 181
 데스크톱이 cloud.pixeling.io에서 여는 독립 개인 · 회사 파일 서비스. Cloud 웹 화면, API, Neon 스키마, 비공개 Cloudflare R2 연동을 갖고, 데스크톱 저장소와 코드 · 배포 · 데이터를 나누지 않습니다. Next.js, PostgreSQL, S3 API. 테스트 파일 200개.
 
 ### pixeling-mobile
-폰 앱 · 2026-10-22 ~ 11-30 · 커밋 478 / 478
+폰 앱 · 2026-10-22 ~ 12-01 · 커밋 478 / 478
 
 Pixeling Desktop을 밖에서 보고 지시하는 iPhone · Android 리모컨. AI 작업은 PC가 하고 폰은 지켜보고, 답하고, 멈추고, 결과물을 봅니다. PC와 연결하지 않았을 때는 폰 안의 데모 PC로 움직입니다. Expo(SDK 58) · Expo Router · React Native, `@expo/ui` SwiftUI · Liquid Glass · SF Symbols, 중계 서버를 통한 짝 맺기, EAS Update. App Store 1.0.0 이후 iOS · Android 1.0.5까지.
 

@@ -1419,21 +1419,21 @@ Codex 도크가 떨어져 나간 09-08 이후에도 pix 서버는 본인이 새 
 | **Pixeling Desktop** | | | |
 | pixeling | 데스크톱 앱 본체 — Electron 호스트, 자체 화면, 프리셋 엔진, 설치본 · 업데이트, 클라우드 서비스 | 2026-09-08 ~ 12-01 | 13,525 / 13,943 |
 | pixeling-claude | Claude 연결 다리 — 공식 Claude Code(stream-json)를 Codex App Server 모양으로 | 09-20 ~ 11-30 | 64 / 64 |
-| pixeling-gemini | Gemini 연결 다리 — Gemini CLI(ACP)를 Codex App Server 모양으로 | 09-19 ~ 11-29 | 75 / 75 |
+| pixeling-gemini | Gemini 연결 다리 — Gemini CLI(ACP)를 Codex App Server 모양으로 | 09-19 ~ 12-01 | 75 / 75 |
 | pixeling-grok | Grok 연결 다리 — 공식 Grok Build(ACP)를 Codex App Server 모양으로 | 09-20 ~ 11-29 | 76 / 76 |
 | pixeling-plugins | 플러그인 마켓 — 폴더 하나를 네 AI가 함께 읽음 | 10-11 ~ 11-25 | 117 / 117 |
 | pixeling-preset-editor | `project.json`을 같은 입력이면 같은 프레임으로 렌더하는 엔진 · CLI | 09-28 ~ 10-20 | 162 / 162 |
 | pixeling-filmcraft | 오픈소스 영상 편집기 FilmCraft를 Pixeling에 맞게 고친 판(Ezitor, 10-20 앱에서 걷어냄) | 10-16 | 10 / 1,963 |
 | pixagent-outputs | 영상 · 사진 결과물 관리 모듈과 로컬 MCP 도구 | 09-14 ~ 09-15 | 7 / 7 |
 | pixagent-cloud | 데스크톱이 여는 개인 · 회사 파일 서비스(cloud.pixeling.io) | 09-15 ~ 11-30 | 181 / 181 |
-| pixeling-mobile | 폰 앱 — PC와 짝을 맺어 지켜보고 답하고 멈추는 리모컨 | 10-22 ~ 11-30 | 478 / 478 |
+| pixeling-mobile | 폰 앱 — PC와 짝을 맺어 지켜보고 답하고 멈추는 리모컨 | 10-22 ~ 12-01 | 478 / 478 |
 | pixeling-monitor | 앱 기록 · 진단 보고 운영 대시보드 | 09-25 ~ 11-02 | 55 / 55 |
 | pixagent-discovery | 트렌딩 쇼츠 · 채널 · 뉴스 · SNS 순위 Discovery 웹앱 | 09-15 ~ 10-22 | 82 / 82 |
 | pixeling-operation | 온라인 사업의 작업 기록과 YouTube 성과를 한곳에서 | 09-16 ~ 10-15 | 142 / 142 |
 | pixeling-desktop-landing | 데스크톱 앱 소개 · 다운로드 랜딩(에디토리얼 판) | 10-15 ~ 10-19 | 52 / 52 |
 | pixeling-guide | 영상 가이드 북과 관리자 게시(pixeling.io/guide) | 11-24 ~ 11-30 | 18 / 18 |
 | pixeling-kakao-engine | 카톡 정리 엔진 — 단톡방 대화를 하루 정리본으로 | 10-07 ~ 11-26 | 28 / 28 |
-| pixeling-kakao-web | 카톡 정리 공개 범위 저장소(app.pixeling.io/kakao) | 10-07 ~ 11-30 | 4 / 583 |
+| pixeling-kakao-web | 카톡 정리 공개 범위 저장소(app.pixeling.io/kakao) | 10-07 ~ 12-01 | 4 / 583 |
 | pixeling-kakao-data | 카톡 정리 엔진이 만든 정리 결과 저장소(앱이 읽는 것만) | 10-07 ~ 12-01 | 3 / 617 |
 | pixeling-downloads | 자체 자료실 API 서버 | 10-02 | 6 / 6 |
 | pixagent-sources | 카톡 대화 → 가명화 · 마스킹 → LLM 증류 지식 색인 | 09-18 | 3 / 3 |
