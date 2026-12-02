@@ -75,7 +75,7 @@ API 존 다섯은 페이지 없이 라우트 핸들러만 두고, 싱가포르 �
 
 | 서비스(커밋 본인 / 함께한 개발자) | 어디서 | 하는 일 |
 |---|---|---|
-| vid-api (18 / 2) | Vultr VPS · Docker compose | Python FastAPI. `api`(영상 정보 · 받기 · 스트림 · 롱투숏2 단락 클립), `worker`(텍스트 창작형 소스 준비: 잡 큐 롱폴 → yt-dlp → ffprobe → 씬컷 → 자막 → R2 presigned PUT), YouTube PO 토큰 서버, 이미지 자동 갱신. 워커는 계산하지 않는다 — 수치는 tc-engine이 정해 잡에 싣는다. R2 키는 이 서버에 없다 |
+| vid-api (18 / 2) | Vultr VPS · Docker compose | Python FastAPI. `api`(영상 정보 · 받기 · 스트림 · 롱투숏2 단락 클립), `worker`(텍스트 창작형 소스 준비: 잡 큐 롱폴 → yt-dlp → ffprobe → 씬컷 → 자막 → R2 presigned PUT), 이미지 자동 갱신. 워커는 계산하지 않는다 — 수치는 tc-engine이 정해 잡에 싣는다. R2 키는 이 서버에 없다 |
 | stt-proxy (2 / 3) | Cloudflare Worker | Deepgram 받아쓰기 콜백을 받아 큰 결과를 R2에 두고 넘긴다(2026-02-10 함께한 개발자가 콜백 본문 초과를 풀려고 세움) |
 | lecture-rag-worker (6 / 0) | Vercel Workflow · Sandbox | 강의 영상을 20분 구간으로 받아쓰고 정리해, 강의 질문에 시점과 함께 답한다(2026-09-17) |
 
@@ -299,7 +299,7 @@ Next.js 16 · React 19 · TypeScript 5 · Tailwind CSS 3 · shadcn/ui · Zustand
 ## Tauri 데스크톱
 
 - 창이 app.pixeling.io를 그대로 열고, 웹이 못 하는 일은 Rust 명령 108개가 맡습니다 — 영상 · 채널 정보와 받기, 오디오 · 프레임 · 자막 추출, 무음 · 장면 전환 찾기, 변환 · 합치기, CapCut 초안 쓰기와 실행(이름에 capcut이 든 명령 13), 영화 · 드라마 쇼츠 전용(18) · 랭킹형 전용(6), 업데이트(9), YouTube · 소셜 로그인과 세션(11), 저장 공간 점검.
-- 함께 싣는 실행 파일 8개 — yt-dlp · ffmpeg · ffprobe · deno · bgutil-pot, 영화 · 드라마 쇼츠 전용 yt-dlp · ffmpeg · ffprobe.
+- 함께 싣는 실행 파일 8개 — yt-dlp · ffmpeg · ffprobe · deno 등, 영화 · 드라마 쇼츠 전용 yt-dlp · ffmpeg · ffprobe.
 - 4플랫폼(Windows NSIS · macOS Apple Silicon · macOS Intel DMG · Linux AppImage) CI 빌드(함께한 개발자가 2026-01에 세움), 업데이트 서명, macOS 공증, R2 · GitHub 승격, `latest.json` 업데이트, 앱 안 업데이트 상태 머신.
 - 릴리스 사슬(본인이 2026-08-27에 다시 짬): 태그 → `create-release` → 네 플랫폼 빌드 → `stage-release-manifest`(바꿀 수 없는 후보 · 출처 기록) → `promote-release`(저장소 소유자만, 수동). Windows Authenticode 서명본은 별도 승격 워크플로.
 - 공개 릴리스 150번 — 1월 38 · 2월 33 · 3월 13 · 4월 1 · 5월 16 · 6월 10 · 7월 16 · 8월 17 · 9월 6. 그중 본인 67번(4 ~ 9월 66 · 2월 1), 함께한 개발자 83번(1 ~ 3월) — 태그된 커밋 작성자 기준입니다. 태그 170개 중 14개는 후보로 멈춘 초안입니다.

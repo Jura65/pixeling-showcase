@@ -47,7 +47,7 @@
 ### pixeling
 데스크톱 앱 본체 · 2026-09-08 ~ 12-01 · 커밋 13,525 / 13,943 · 공개 릴리스 173번
 
-Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 리스트업, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,332개.
+Electron 독립 호스트, 직접 만든 화면(React 19 · Vite 8 · TypeScript · Tailwind v4), 프리셋 런타임, 로컬 서비스(결과물 · 예약 · 미디어 · API 키 금고 · 샌드박스), 설치본 · 서명 · 패치 업데이트, 클라우드 서비스(AI 게이트웨이, 계정 identity, 폰 중계, SNS 자동화, 고객지원)를 한 저장소에 둡니다. 화면과 기능 전체는 [desktop.md](desktop.md). 테스트 파일 4,332개.
 
 ### pixeling-claude · pixeling-gemini · pixeling-grok
 AI 연결 다리 · 2026-09-19 ~ 12-01 · 커밋 64 · 75 · 76 (모두 본인)

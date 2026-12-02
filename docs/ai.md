@@ -433,7 +433,7 @@ AI가 앱을 직접 다루도록 앱이 내주는 도구입니다. 165개는 운
 | 프리셋 에디터 | 4 | `editor_templates` `editor_validate` `editor_frame` `editor_render` |
 | API 키 | 15 | 키 목록 · 연결 상태 · 바깥 API 요청 · Kie 그림 올리기 · 결과 받기 · Typecast 목소리 복제 · Voicebox TTS, 키 저장 · 이름 변경 · 켜고 끄기 · 삭제 요청 등 관리 8개 |
 | 앱 조작 | 8 | `app_navigate` `app_state` `app_settings` `app_threads` `app_schedules` `app_start_chat` `app_projects` `app_ui` |
-| 앱 기능 부르기 | 27 | 디스커버리 · 디자인 시작 · 회의록 · 오피스 파일 · 파일 비교 · 스튜디오로 열기 · PDF · 전자책 · 브랜드, 다운로드 자료 · 결과물 · 카톡 정리 · YouTube · 리스트업 · 대본 추출 · 목소리 · 대화 설정, 프리셋 · 작가 · 디자인 · 대화 공유 · 클라우드 · 책장 · 프로젝트 자동화 · 계정 · 협업 |
+| 앱 기능 부르기 | 27 | 디스커버리 · 디자인 시작 · 회의록 · 오피스 파일 · 파일 비교 · 스튜디오로 열기 · PDF · 전자책 · 브랜드, 다운로드 자료 · 결과물 · 카톡 정리 · YouTube · 대본 추출 · 목소리 · 대화 설정, 프리셋 · 작가 · 디자인 · 대화 공유 · 클라우드 · 책장 · 프로젝트 자동화 · 계정 · 협업 |
 | 파일 · 대화 · 음성 · 책 | 7 | 파일 열기 · 터미널 읽기 · 클라우드 자산 읽기 · 열기 · 목소리 고르기 · TTS 만들기 · 전자책 쪽 읽기 |
 | 독 보기 | 1 | `app_view` — 독 카드를 읽고 허용된 카드를 열고 닫습니다(개발 중 기능) |
 | Blender | 6 | `blender_live_open` `blender_live_scene` `blender_live_run` `blender_live_view` `blender_live_save` `blender_live_render` |
@@ -467,4 +467,4 @@ AI가 앱을 직접 다루도록 앱이 내주는 도구입니다. 165개는 운
 | 배포 · 서명 | SSL.com eSigner(Windows 서명), Apple 공증 |
 | 글꼴 배포처 | G마켓, 카페24, 에스코어, LINE Seed, 우아한형제들, 경기도 |
 
-Pixeling 자체 서비스 6개(AI 게이트웨이, 계정 · 권한, 리스트업 보관함, 폰 중계, 소셜 자동화 중계, 고객지원)와 클라우드 · 디스커버리 · 학습 사이트는 바깥 연결 수에 넣지 않았습니다.
+Pixeling 자체 서비스(AI 게이트웨이, 계정 · 권한, 폰 중계, 소셜 자동화 중계, 고객지원 등)와 클라우드 · 디스커버리 · 학습 사이트는 바깥 연결 수에 넣지 않았습니다.
