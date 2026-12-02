@@ -1039,7 +1039,7 @@ Pixeling Desktop은 AI 코딩 에이전트 여럿을 지휘해 만들었습니�
 | 오퍼레이션 | operation.pixeling.io | eho2887/pixeling-operation | 2026-09-16 ~ 10-15 | main 142(142) | Vite 8 · JS · Vercel 함수 · Tauri 2 |
 | 운영 모니터 | pixeling-monitor.vercel.app(비공개) | eho2887/pixeling-monitor | 2026-09-25 ~ 11-02 | main 55(55) | Next.js 16 · drizzle · Neon · PGlite · Recharts |
 | 카톡 정리 | app.pixeling.io/kakao | eho2887/pixeling-kakao-engine · -data · -web | 2026-10-07 ~ 매일 | 엔진 main 28(28) · 자동 커밋(모든 이력) 1,189 | Node 22(의존성 0) · GitHub Actions · Pages |
-| 폰 앱 | App Store · Google Play(비공개 테스트) | eho2887/pixeling-mobile | 2026-10-22 ~ 진행 중 | main 9253181 까지 478(478) · 12-01 17:56 | Expo SDK 58 · React Native 0.88 · EAS |
+| 폰 앱 | iPhone: App Store(개발 완료) · Android: Google Play 비공개 테스트(진행 중) | eho2887/pixeling-mobile | 2026-10-22 ~ 12-01 · iPhone 완료, Android 진행 중 | main 9253181 까지 478(478) · 12-01 17:56 | Expo SDK 58 · React Native 0.88 · EAS |
 
 ---
 
@@ -1205,7 +1205,7 @@ Pixeling Desktop은 AI 코딩 에이전트 여럿을 지휘해 만들었습니�
 
 ### 폰 앱 — Pixeling for iPhone · Android
 
-**2026-10-22 ~ 진행 중 · 커밋 478(본인 478, main 9253181, 12-01 17:56) · eho2887/pixeling-mobile**
+**2026-10-22 ~ 12-01 · iPhone 개발 완료(App Store 1.0.5) · Android 진행 중(Google Play 비공개 테스트) · 커밋 478(본인 478, main 9253181, 12-01 17:56) · eho2887/pixeling-mobile**
 
 ![그림 W18 — App Store 스크린숏 다섯](assets/around/mobile_store.webp)
 
@@ -1425,7 +1425,7 @@ Codex 도크가 떨어져 나간 09-08 이후에도 pix 서버는 본인이 새 
 | pixeling-filmcraft | 오픈소스 영상 편집기 FilmCraft를 Pixeling에 맞게 고친 판(Ezitor, 10-20 앱에서 걷어냄) | 10-16 | 10 / 1,963 |
 | pixagent-outputs | 영상 · 사진 결과물 관리 모듈과 로컬 MCP 도구 | 09-14 ~ 09-15 | 7 / 7 |
 | pixagent-cloud | 데스크톱이 여는 개인 · 회사 파일 서비스(cloud.pixeling.io) | 09-15 ~ 11-30 | 181 / 181 |
-| pixeling-mobile | 폰 앱 — PC와 짝을 맺어 지켜보고 답하고 멈추는 리모컨 | 10-22 ~ 12-01 | 478 / 478 |
+| pixeling-mobile | 폰 앱 — PC와 짝을 맺어 지켜보고 답하고 멈추는 리모컨(iPhone 개발 완료 · Android 진행 중) | 10-22 ~ 12-01 | 478 / 478 |
 | pixeling-monitor | 앱 기록 · 진단 보고 운영 대시보드 | 09-25 ~ 11-02 | 55 / 55 |
 | pixagent-discovery | 트렌딩 쇼츠 · 채널 · 뉴스 · SNS 순위 Discovery 웹앱 | 09-15 ~ 10-22 | 82 / 82 |
 | pixeling-operation | 온라인 사업의 작업 기록과 YouTube 성과를 한곳에서 | 09-16 ~ 10-15 | 142 / 142 |

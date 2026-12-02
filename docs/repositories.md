@@ -80,7 +80,7 @@ Pixeling Cloud · 2026-09-15 ~ 11-30 · 커밋 181 / 181
 데스크톱이 cloud.pixeling.io에서 여는 독립 개인 · 회사 파일 서비스. Cloud 웹 화면, API, Neon 스키마, 비공개 Cloudflare R2 연동을 갖고, 데스크톱 저장소와 코드 · 배포 · 데이터를 나누지 않습니다. Next.js, PostgreSQL, S3 API. 테스트 파일 200개.
 
 ### pixeling-mobile
-폰 앱 · 2026-10-22 ~ 12-01 · 커밋 478 / 478
+폰 앱 · 2026-10-22 ~ 12-01 · 커밋 478 / 478 · iPhone 개발 완료(App Store) · Android 진행 중(Google Play 비공개 테스트)
 
 Pixeling Desktop을 밖에서 보고 지시하는 iPhone · Android 리모컨. AI 작업은 PC가 하고 폰은 지켜보고, 답하고, 멈추고, 결과물을 봅니다. PC와 연결하지 않았을 때는 폰 안의 데모 PC로 움직입니다. Expo(SDK 58) · Expo Router · React Native, `@expo/ui` SwiftUI · Liquid Glass · SF Symbols, 중계 서버를 통한 짝 맺기, EAS Update. App Store 1.0.0 이후 iOS · Android 1.0.5까지.
 
