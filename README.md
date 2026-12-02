@@ -39,8 +39,8 @@
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/conv_done_dark.webp"><img src="assets/screens/conv_done_light.webp" alt="완성"></picture><br><sub><b>완성</b> — 쓰인 프리셋 · AI · 목소리 · 영상 모델과 비용 출처</sub></td>
 </tr>
 <tr>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/easy_dark.webp"><img src="assets/screens/easy_light.webp" alt="기획실"></picture><br><sub><b>기획실</b> — 잘되는 쇼츠 하나로 기획안 3개, 디자인 268개</sub></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/three_d_dark.webp"><img src="assets/screens/three_d_light.webp" alt="3D 자동화"></picture><br><sub><b>3D 자동화</b> — AI가 Blender를 조작해 3D 쇼츠와 메이킹 영상</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/easy_dark.webp"><img src="assets/screens/easy_light.webp" alt="기획실"></picture><br><sub><b>기획실</b> — 잘되는 쇼츠 하나로 기획 · 소재 · 디자인 · 완성 영상까지. 본인이 AI 쪽을 지원해 만들어진 기능</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/three_d_dark.webp"><img src="assets/screens/three_d_light.webp" alt="3D 자동화"></picture><br><sub><b>3D 자동화</b> — AI가 Blender를 조작해 3D 쇼츠와 메이킹 영상. 본인이 AI 쪽을 지원해 만들어진 기능</sub></td>
 </tr>
 <tr>
 <td><img src="assets/screens/link_make_light.webp" alt="원테이크"><br><sub><b>원테이크</b> — 링크 하나로 그 영상의 편집 구성을 읽어 제작</sub></td>
@@ -48,11 +48,11 @@
 </tr>
 <tr>
 <td><img src="assets/screens/design_books_light.webp" alt="픽셀링 오피스"><br><sub><b>픽셀링 오피스</b> — 말로 보고서 · 발표 · 표 · 카드뉴스 · 전자책</sub></td>
-<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/studio_dark.webp"><img src="assets/screens/studio_light.webp" alt="픽셀링 스튜디오"></picture><br><sub><b>픽셀링 스튜디오</b> — 타임라인 편집기, AI 편집</sub></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/studio_dark.webp"><img src="assets/screens/studio_light.webp" alt="픽셀링 스튜디오"></picture><br><sub><b>픽셀링 스튜디오</b> — 타임라인 편집기. 본인이 AI 쪽(AI 편집)을 지원해 만들어진 기능</sub></td>
 </tr>
 <tr>
-<td><img src="assets/screens/longform_light.webp" alt="유통 자동화"><br><sub><b>유통 자동화</b> — 해외 채널 새 영상을 한국어 · 지정 그림체로</sub></td>
-<td><img src="assets/screens/listup_light.webp" alt="리스트업"><br><sub><b>리스트업</b> — YouTube · TikTok · Instagram 공개 영상 수집</sub></td>
+<td><img src="assets/screens/longform_light.webp" alt="유통 자동화"><br><sub><b>유통 자동화</b> — 해외 채널 새 영상을 한국어 · 지정 그림체로. 본인이 AI 쪽을 지원해 만들어진 기능</sub></td>
+<td><img src="assets/screens/computer_light.webp" alt="컴퓨터 사용"><br><sub><b>컴퓨터 사용</b> — AI가 PC의 다른 앱(Excel 등)을 조작</sub></td>
 </tr>
 <tr>
 <td><img src="assets/screens/presets_real.webp" alt="프리셋"><br><sub><b>프리셋</b> — 공식 · 공용 · 내 프리셋 156개, 고르면 새 채팅에 규격과 제작 방식이 들어감</sub></td>
@@ -64,7 +64,7 @@
 </tr>
 </table>
 
-<sub>화면은 2026-12-01 현재 디자인을 앱의 시험용 가짜 데이터로 띄워 찍었습니다. 프리셋 · 예약 · 디스커버리 · 오퍼레이션 네 화면은 로그인한 실제 개발 창(색 조합 '하늘')에서 찍었고, 남의 썸네일 · 채널 이름 · 글 제목은 흐리게 가렸습니다. 화면 40가지 전부는 <a href="docs/desktop.md">docs/desktop.md</a>에 있습니다.</sub>
+<sub>화면은 2026-12-01 현재 디자인을 앱의 시험용 가짜 데이터로 띄워 찍었습니다. 프리셋 · 예약 · 디스커버리 · 오퍼레이션 네 화면은 로그인한 실제 개발 창(색 조합 '하늘')에서 찍었고, 남의 썸네일 · 채널 이름 · 글 제목은 흐리게 가렸습니다. 화면 39가지 전부는 <a href="docs/desktop.md">docs/desktop.md</a>에 있습니다.</sub>
 
 ### 화면과 기능
 
@@ -72,13 +72,13 @@
 |---|---|
 | 만들기 | 대화로 제작, 프리셋, 기획실, 원테이크, 노래형, 인별 사진형, 3D 자동화, 유통 자동화, 짜집기 자동화, 썸네일 편집기, 픽셀링 오피스(문서 · 발표 · 표 · PDF 도구 16개 · 회의록 · 화이트보드 · 전자책), 픽셀링 스튜디오, SNS 이미지 만들기, 제휴 콘텐츠, 예약, 프로젝트 자동화 |
 | 결과 · 자료 | 결과물, 클라우드(협업 공간 포함), 다운로드 자료, 메모리 |
-| 찾기 | 리스트업, 디스커버리, NexLev 검색, 명령 메뉴(`Ctrl+K`) |
+| 찾기 | 디스커버리, NexLev 검색, 명령 메뉴(`Ctrl+K`) |
 | 운영 | 현황(위젯 10개), 오퍼레이션, YouTube 게시, SNS 게시, Instagram 자동화 DM |
 | 배우기 | 픽셀러닝(강의 보기와 강의 근거 질문), 전자책 작업실, 카톡 정리, 가이드 북 |
 | 대화와 AI | 네 AI 한 화면, 여러 계정 · 창마다 다른 계정, API 키 금고, 음성 채팅 · 받아쓰기 · TTS, 컴퓨터 사용, 보조 AI, 곁가지 대화, 오른쪽 · 아래 패널 13종(파일 · 브라우저 · 터미널 · 바뀐 파일 · 계획 · 출처 · 결과물 · 프리셋 편집 등), 플러그인 · 스킬, 만드는 과정 보기 |
 | 플랫폼 | 서명된 패치 업데이트, 폰 앱 연결, 작은 창 · 빠른 대화 창 · 작업 관리자, 설정 22개 절, 운영 기록 · 진단 보고, 고객지원, Pixeling 계정 · 구독 |
 
-화면마다 하는 일과 상태(출시 · 운영진 시험 · 개발 중)는 [docs/desktop.md](docs/desktop.md)에 하나씩 적었습니다.
+기획실 · 3D 자동화 · 유통 자동화 · 픽셀링 스튜디오는 본인이 AI 쪽을 지원해 만들어진 기능입니다. 화면마다 하는 일과 상태(출시 · 운영진 시험 · 개발 중)는 [docs/desktop.md](docs/desktop.md)에 하나씩 적었습니다.
 
 <br>
 
@@ -277,7 +277,7 @@ Pixeling Desktop의 화면 디자인은 사용자가 생각하고 정했습니�
 <a name="editors"></a>
 <p align="center"><img src="assets/editorial/ch05.webp" width="100%" alt="05 Built to edit — 편집기"></p>
 
-AI가 만든 영상을 사람이 그 자리에서 고칠 수 있게 하려고, 편집기를 직접 여러 번 만들었습니다. 9월 말 렌더 엔진(**프리셋 에디터 엔진**)을 따로 떼어 만들고, 그 위에 데스크톱 앱 안 편집기를 지었습니다. 지금 앱에서 쓰는 것은 엔진 · **프리셋 편집 탭** · 캡컷형 **픽셀링 스튜디오** 셋입니다. 결과물 에디터 · 기본 에디터 · 결과물을 뒤에서 다시 나누던 요소분해 · 오픈소스 편집기를 고쳐 넣은 Ezitor · 4월의 Rust 네이티브 편집기는 만들어 써 본 뒤 걷어냈고, 그중 일부는 기능과 설계를 다음 편집기로 넘겼습니다.
+AI가 만든 영상을 사람이 그 자리에서 고칠 수 있게 하려고, 편집기를 직접 여러 번 만들었습니다. 9월 말 렌더 엔진(**프리셋 에디터 엔진**)을 따로 떼어 만들고, 그 위에 데스크톱 앱 안 편집기를 지었습니다. 지금 앱에서 쓰는 것은 엔진 · **프리셋 편집 탭**이고, 캡컷형 **픽셀링 스튜디오**는 본인이 AI 쪽을 지원해 만들어진 편집기입니다. 결과물 에디터 · 기본 에디터 · 결과물을 뒤에서 다시 나누던 요소분해 · 오픈소스 편집기를 고쳐 넣은 Ezitor · 4월의 Rust 네이티브 편집기는 만들어 써 본 뒤 걷어냈고, 그중 일부는 기능과 설계를 다음 편집기로 넘겼습니다.
 
 **지금 쓰는 편집기**
 
@@ -285,9 +285,8 @@ AI가 만든 영상을 사람이 그 자리에서 고칠 수 있게 하려고, �
 |---|---|---|---|---|
 | 01 | 프리셋 에디터 엔진 — 앱에 고정 사본 | 저장소 `pixeling-preset-editor` | 2026-09-28 · 10-20 | 162 (160) |
 | 02 | 프리셋 편집 탭 | `components/preset_editor` | 2026-09-28 · 11-05 | 210 (210) |
-| 03 | 픽셀링 스튜디오 | `components/studio` | 2026-10-23 · 12-01 | 526 (36) |
-| | 　〃 편집 엔진 | `lib/video_editor` | 2026-10-23 · 12-01 | 302 (8) |
-| | 　〃 프리셋 엔진 2 문서 | `lib/preset_engine2` | 2026-10-23 · 11-30 | 187 (6) |
+| 03 | 픽셀링 스튜디오 — 본인은 AI 쪽 지원 | `components/studio` · 편집 엔진 `lib/video_editor` | 2026-10-23 · 12-01 | AI 쪽 지원 |
+| | 프리셋 엔진 2 문서 | `lib/preset_engine2` | 2026-10-23 · 11-30 | 187 (6) |
 
 **만들었다가 걷어낸 편집기**
 
@@ -304,7 +303,7 @@ AI가 만든 영상을 사람이 그 자리에서 고칠 수 있게 하려고, �
 <sub>커밋은 2026-12-01에 `git log --format='%an' -- <경로> | sort | uniq -c`로 센 값입니다(병합 커밋 포함, Pixeling Desktop 저장소는 c56610c1c). 본인에는 Jura65 · eho2887 · Antigravity 등 본인 계정과 에이전트의 커밋이 모두 들어 있고, 괄호는 그중 Jura65 계정입니다. 경로가 겹치는 커밋이 있어 줄을 더하지 않습니다.</sub>
 
 <p align="center"><img src="assets/editors/editor_lineage.webp" width="100%" alt="편집기 계보 — 지금 쓰는 편집기 셋과 걷어낸 편집기 다섯의 주마다의 커밋, 칸마다 날짜 · 까닭 · 다음으로 넘긴 것"></p>
-<p align="center"><sub><b>그림 E1</b> 편집기 계보. A는 편집기마다 주마다의 커밋을 '지금 쓰는 편집기'와 '만들었다가 걷어낸 편집기'로 나눠 보인 것(주홍 = Jura65 계정), B는 지금 쓰는 편집기, C는 걷어낸 편집기의 날짜 · 까닭 · 다음으로 넘긴 것.</sub></p>
+<p align="center"><sub><b>그림 E1</b> 편집기 계보. A는 편집기마다 주마다의 커밋을 '지금 쓰는 편집기'와 '만들었다가 걷어낸 편집기'로 나눠 보인 것(주홍 = Jura65 계정), B는 지금 쓰는 편집기, C는 걷어낸 편집기의 날짜 · 까닭 · 다음으로 넘긴 것. 그림 속 03 픽셀링 스튜디오는 본인이 AI 쪽을 지원해 만들어진 편집기입니다.</sub></p>
 
 ### 지금 쓰는 편집기
 
@@ -338,9 +337,9 @@ AI가 쓴 `project.json`을 쇼츠 영상으로 같은 입력이면 같은 프�
 <td width="50%" valign="top"><img src="assets/editors/edit_tab_insta_style.webp" alt="편집 탭 — 인스타형의 스타일 칸: 기본 템플릿 9개, 화면 비율, 배경"><br><sub><b>그림 E5b</b> 인스타형의 스타일 칸 — 기본 템플릿 9개, 화면 비율 4가지, 배경 · 그라데이션 · 그림자.</sub></td>
 </tr></table>
 
-#### 03 · 픽셀링 스튜디오 — 캡컷형 편집기 (2026.10.23 – )
+#### 03 · 픽셀링 스튜디오 — 캡컷형 편집기, 본인은 AI 쪽 지원 (2026.10.23 – )
 
-옛 편집기를 고치지 않고 새로 지은 타임라인 편집기입니다(10월 22일 "아예 새로 만드는 거야"). 10월 23일 개발 창에 처음 들어갔고, 10월 28일 이용 권한이 있는 모든 Pix 계정에 열렸고, 11월 1일부터 옛 편집기 주소가 모두 이리로 옵니다. 미디어 · 오디오 · 음성 · 텍스트 · 스티커 · 편집효과 · 전환 · 캡션 · 필터 · 조정 · 템플릿 · 댓글 도구, 변형 키프레임 · 혼합 모드 · 배경 제거 · 마스크 · 속도가 있는 속성 칸, 자석 메인 트랙이 있는 타임라인을 갖췄고, 내보내기는 WebCodecs와 mediabunny로 합니다. 스튜디오 폴더 커밋 526개(eho2887 435 · Antigravity 55 · Jura65 36)와 편집 엔진 `lib/video_editor` 302개가 이 편집기의 몫입니다.
+본인이 AI 쪽을 지원해 만들어진 편집기입니다. 본인 몫은 AI 편집 쪽, 곧 AI가 스튜디오를 읽고 고치는 MCP 도구 6개(`studio_read` · `studio_edit` · `studio_frame` · `studio_speak` · `studio_image` · `studio_find`)를 비롯한 AI 연결입니다. 옛 편집기를 고치지 않고 새로 지은 타임라인 편집기입니다(10월 22일 "아예 새로 만드는 거야"). 10월 23일 개발 창에 처음 들어갔고, 10월 28일 이용 권한이 있는 모든 Pix 계정에 열렸고, 11월 1일부터 옛 편집기 주소가 모두 이리로 옵니다. 미디어 · 오디오 · 음성 · 텍스트 · 스티커 · 편집효과 · 전환 · 캡션 · 필터 · 조정 · 템플릿 · 댓글 도구, 변형 키프레임 · 혼합 모드 · 배경 제거 · 마스크 · 속도가 있는 속성 칸, 자석 메인 트랙이 있는 타임라인을 갖췄고, 내보내기는 WebCodecs와 mediabunny로 합니다.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editors/studio_dark.webp"><img src="assets/editors/studio_light.webp" width="100%" alt="픽셀링 스튜디오 — 자막 두 줄, 텍스트 클립, 영상 클립 둘, 배경 음악과 내레이션 소리 트랙이 놓인 타임라인, 플레이어, 캡션 목록"></picture></p>
 <p align="center"><sub><b>그림 E6</b> 픽셀링 스튜디오 — 타임라인에 자막 두 줄(SRT 가져오기) · '예능 자막' 텍스트 · 영상 둘(그림 E2의 엔진 견본) · 배경 음악과 내레이션 소리 트랙, 오른쪽은 캡션 목록.</sub></p>
@@ -1274,7 +1273,7 @@ PC 에서 도는 Pixeling Desktop 을 밖에서 보고 지시하는 iPhone · An
 2. **스토어 빌드의 첫 실행 JS(11-28 ~ 11-29).** 짝 맺기 계정 확인(DPoP)은 EAS Update 로 나갔지만, EAS Update 는 받아 두기만 하고 다음 실행부터 씁니다. 머리 없는 claim 받기가 끝나는 날부터 새로 깐 앱의 '설치 → 로그인 → 바로 짝 맺기'가 막다른 글에 걸리게 돼, iOS 1.0.5 · Android vc6 를 새로 내 첫 실행부터 DPoP 가 들게 했습니다(2e0c597).
 3. **운영 중계의 느린 전송(11-11).** 함수끼리 깨울 길이 없어 저장소를 0.7초마다 다시 읽었고, 보내기 한 번에 양쪽에서 0.7초씩 늦었습니다. 폰이 답을 기다리거나 PC 가 일하는 동안 메일함에 `hot=1` 을 싣고, 중계는 hot 이면 처음 8초 동안 0.15초마다 읽게 했습니다. 실제 다리를 운영 주소에 붙여 폰 → PC → 폰 왕복 0.8초를 쟀습니다.
 4. **로그인이 빠진 채 나간 1.0.2(11-16 ~ 11-18).** 운영 로그인 서버가 없어 스토어판이 로그인을 숨긴 채 나갔습니다. 운영 로그인 서버를 올려 로그인이 보이는 1.0.3 을 냈고, 정책 묶음에 폰 이용권 키가 빠진 배포는 다시 하고 키 없는 묶음을 거절하게 했으며, Safari 로그인 창에서 상태 쿠키가 돌아오지 않던 구글 로그인은 두 쿠키를 `SameSite=None; Secure` 로 고쳤습니다.
-5. **고장처럼 보이던 '아직 없는 기능'(11-24).** 폰이 부르는 요청 169개를 PC 다리와 하나씩 맞대 보니 리스트업 · 협업 공간 · 자료실은 폰 화면만 있고 PC 다리가 없었습니다. 화면이 'PC에서만 쓸 수 있어요'를 보이게 하고, PC 쪽에 다리 셋을 지은 뒤 계약 맞대기 시험(`bridge-trio.e2e`)을 붙였습니다.
+5. **고장처럼 보이던 '아직 없는 기능'(11-24).** 폰이 부르는 요청 169개를 PC 다리와 하나씩 맞대 보니 협업 공간 · 자료실 등은 폰 화면만 있고 PC 다리가 없었습니다. 화면이 'PC에서만 쓸 수 있어요'를 보이게 하고, PC 쪽에 다리 셋을 지은 뒤 계약 맞대기 시험(`bridge-trio.e2e`)을 붙였습니다.
 6. **SDK 58 에서 화면이 겹겹이 쌓임(11-11).** 맨 바깥 내비게이션이 한 칸짜리 겉 스택으로 바뀌어 '맨 위로 닫기'가 아무것도 닫지 않았고, 사이드바로 옮길 때마다 화면이 쌓였습니다(폰 로그 13겹). `(tabs)` 가 든 진짜 스택을 찾아 닫게 했습니다(2e5fe8a).
 
 #### 사용자가 직접 정한 것
