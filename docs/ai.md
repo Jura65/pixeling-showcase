@@ -22,14 +22,14 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | Grok | Grok Build 로그인 | 연결 다리 **pixeling-grok**가 공식 Grok Build를 ACP로 띄웁니다. |
 
 - 모델 ID 앞머리(`claude:` · `gemini:` · `grok:`)와 대화 ID로 요청을 나눠 보내고, 대화 목록은 하나로 합칩니다. 다리는 공식 실행 파일을 고치지 않습니다.
-- **계정과 키**: ChatGPT 계정은 최대 50개, Claude · Grok 프로필은 회사마다 20개까지 둡니다. OpenAI 계정의 보관 사본은 Windows DPAPI · macOS 키체인 금고에 두고, 지금 쓰는 계정만 Codex의 `auth.json`에 둡니다. Claude · Grok 로그인은 각 공식 CLI가 두는 자리(프로필 폴더, macOS의 Claude는 키체인)에 그대로 둡니다. API 키도 같은 방식의 금고에 두고, 사용자가 켜면 개인 Google Drive에 암호화해 동기화합니다(기본 꺼짐 · 지금은 시험 계정만). 평상시 요청에는 호스트가 키를 대신 붙여 화면에 키 원문을 보내지 않고, 사용자가 키 보기 · 수정을 고르거나 대화에서 자기 키를 보여 달라고 할 때만 원문을 꺼냅니다.
+- **계정과 키**: ChatGPT 계정은 최대 50개, Claude · Grok 프로필은 회사마다 20개까지 둡니다. OpenAI 계정의 보관 사본은 Windows DPAPI · macOS 키체인 금고에 두고, 지금 쓰는 계정만 Codex의 `auth.json`에 둡니다. Claude · Grok 로그인은 각 공식 CLI가 두는 자리(프로필 폴더, macOS의 Claude는 키체인)에 그대로 둡니다. API 키도 같은 방식의 금고에 두고, 사용자가 켜면 개인 Google Drive에 암호화해 동기화합니다(기본 꺼짐 · 지금은 테스트 계정만). 평상시 요청에는 호스트가 키를 대신 붙여 화면에 키 원문을 보내지 않고, 사용자가 키 보기 · 수정을 고르거나 대화에서 자기 키를 보여 달라고 할 때만 원문을 꺼냅니다.
 - **사용 한도**: OpenAI는 5시간 · 주간 한도와 재설정 시각, Claude는 모델 턴을 쓰지 않는 사용량 조회로 같은 표시를 합니다.
 - **샌드박스와 승인**: 권한은 읽기 전용 · 작업 폴더 · 승인 후 실행 · 전체 권한 네 단계입니다. 다른 AI의 셸 명령은 작업 폴더 모드에서 Codex 샌드박스로 돌려 쓰기를 대화 · 임시 폴더로 묶고 네트워크를 막습니다. 승인 후 실행 모드는 승인한 명령도 샌드박스 안에서 돌리고, 사람이 그 호출을 따로 허락했을 때만 밖에서 돌립니다. 전체 권한 모드는 샌드박스 없이 돌리고, 읽기 전용 모드는 셸 명령을 거절합니다. AI가 앱 단추를 누를 때 결제 단추는 누르지 않고, 지우기 · 밖으로 올리기 · 설치 같은 단추는 앱이 확인 카드로 따로 묻습니다. 컴퓨터 조작은 앱마다 사람이 정한 허락(항상 허용 · 묻기 · 막기)을 따릅니다. 사람이 권한을 넓게 맡긴 범위(전체 권한 모드에서 다른 대화 지우기, 승인한 YouTube 업로드의 마지막 저장 등)는 앱이 이어서 처리합니다. 대화마다 켜는 '나 대신 승인'도 있습니다.
 - **로컬 모델**: Ollama · LM Studio가 깔려 있으면 찾아서 보여 줍니다(대화 공급자로 쓰는 기능은 아직 없습니다).
 
 ## 플러그인 16개
 
-플러그인 하나를 네 AI가 함께 읽습니다. 앱은 플러그인 저장소의 고정 사본(판과 파일 지문을 잠근 것)을 상태 폴더에 준비해, OpenAI는 App Server 마켓으로, Claude는 Claude Code 플러그인 마켓으로, Gemini는 확장 설치로, Grok은 Grok Build 플러그인으로 각각 등록합니다. 플러그인 화면에서는 OpenAI 공개 스킬과 Google 공식 Gemini 확장 46개도 찾아 설치할 수 있습니다.
+플러그인 하나를 네 AI가 함께 읽습니다. 앱은 플러그인 저장소의 고정 사본(버전과 파일 지문을 잠근 것)을 상태 폴더에 준비해, OpenAI는 App Server 마켓으로, Claude는 Claude Code 플러그인 마켓으로, Gemini는 확장 설치로, Grok은 Grok Build 플러그인으로 각각 등록합니다. 플러그인 화면에서는 OpenAI 공개 스킬과 Google 공식 Gemini 확장 46개도 찾아 설치할 수 있습니다.
 
 | 플러그인 | 하는 일 | 스킬 |
 |---|---|---:|
@@ -39,7 +39,7 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | subtitle-polish | 한국어 자막을 읽기 좋게 | 1 |
 | pixeling-design | 브랜드 규칙과 쓰임새별 규격에 맞춘 이미지 · 브랜드 디자인 | 18 |
 | pixeling-dev-platform | 앱 · 백엔드 · 배포 · AI 기능 개발 | 30 |
-| pixeling-dev-quality | 코드 검토 · 재현 · 자동 시험 · 보안 | 19 |
+| pixeling-dev-quality | 코드 검토 · 재현 · 자동 테스트 · 보안 | 19 |
 | pixeling-dev-web | 웹앱 · 게임 · 3D 화면 | 24 |
 | pixeling-growth | 콘텐츠 조사 · 게시 준비 · 채널 성장 | 21 |
 | pixeling-jarvis | 말로 앱과 컴퓨터에 일을 맡기기 | 18 |
@@ -121,7 +121,7 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | `app-expo-rn` | Expo·React Native로 휴대폰 화면과 이동 구조를 구현한다. |
 | `app-flutter` | Flutter 앱을 구현하고 플랫폼별 배포용 파일을 준비한다. |
 | `app-ios` | Swift·SwiftUI로 iOS 화면을 만들고 시뮬레이터에서 진단한다. |
-| `app-macos` | SwiftUI·AppKit 앱을 빌드하고 실행·로그·시험으로 문제를 찾는다. |
+| `app-macos` | SwiftUI·AppKit 앱을 빌드하고 실행·로그·테스트로 문제를 찾는다. |
 | `app-store-release` | 완성한 앱의 등록 정보·파일을 앱스토어와 플레이스토어 등에 제출할 형태로 준비한다. |
 | `backend-architecture` | 서비스 규모와 흐름에 맞게 서버 구조·API 경계를 설계한다. |
 | `backend-auth` | 로그인과 인증을 붙이고 서버에서 사용자 신원을 검증한다. |
@@ -132,7 +132,7 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | `backend-payments-stripe` | Stripe를 사용하는 해외 결제·구독의 서버 연동을 구현한다. |
 | `backend-privacy-ops` | 국내 개인정보 처리 요구사항을 서비스 저장·운영 방식과 대조한다. |
 | `backend-shopify` | Shopify CLI로 앱·확장을 만들고 쇼핑몰 연동을 점검한다. |
-| `deploy-ci` | 빌드·시험·배포 파이프라인을 구성하고 실패 원인을 찾는다. |
+| `deploy-ci` | 빌드·테스트·배포 파이프라인을 구성하고 실패 원인을 찾는다. |
 | `deploy-cloud` | AWS·Google Cloud·Azure·네이버 클라우드에서 필요한 배포 구성을 정한다. |
 | `deploy-cloudflare` | Workers와 저장소 등 Cloudflare 제품을 골라 서비스를 배포·운영한다. |
 | `deploy-containers` | Docker 이미지·Compose 구성을 만들고 컨테이너 배포를 준비한다. |
@@ -149,17 +149,17 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | `eng-architecture` | 코드 구조를 읽고 자주 함께 바뀌는 로직과 모듈 경계를 정리한다. |
 | `eng-code-review` | 변경분에서 실제 동작을 깨뜨릴 문제를 찾아 근거를 붙인다. |
 | `eng-codebase-docs` | 저장소 구조와 코드를 설명하는 문서를 작성하고 구현과의 차이를 찾는다. |
-| `eng-debugging` | 버그·멈춤·시험 실패를 재현하고 관찰 결과로 원인을 좁힌다. |
+| `eng-debugging` | 버그·멈춤·테스트 실패를 재현하고 관찰 결과로 원인을 좁힌다. |
 | `eng-git-commit-pr` | 변경을 검토 가능한 커밋·브랜치·PR로 정리한다. |
 | `eng-merge-release` | 병합·리베이스 충돌을 해결하고 버전·태그·릴리스를 확인한다. |
 | `eng-plan-execute` | 명세나 이슈를 구현·검증 가능한 작업으로 나누어 수행한다. |
 | `eng-prototype` | 설계 질문 하나를 검증할 작은 시제품을 만든다. |
 | `eng-review-response` | 리뷰 의견을 코드와 대조해 수정하거나 근거를 갖춰 답한다. |
-| `eng-tdd` | 실패하는 시험을 먼저 쓰고 통과시키면서 기능이나 수정을 구현한다. |
+| `eng-tdd` | 실패하는 테스트를 먼저 쓰고 통과시키면서 기능이나 수정을 구현한다. |
 | `qa-accessibility-audit` | 실제 화면을 접근성 기준에 맞춰 점검하고 문제를 기록한다. |
 | `qa-accessibility-fix` | 확인된 접근성 문제를 고치고 화면 읽기 동작을 정리한다. |
 | `qa-frontend-debug` | 브라우저·Electron 화면을 직접 조작해 기능과 표시 문제를 진단한다. |
-| `qa-test-suite` | 시험 범위를 정하고 자동 시험과 간헐적 실패를 정비한다. |
+| `qa-test-suite` | 테스트 범위를 정하고 자동 테스트와 간헐적 실패를 정비한다. |
 | `qa-web-quality-audit` | 주요 페이지의 속도·품질을 기기와 상태별로 측정한다. |
 | `sec-code-review` | 사용자 저장소 변경을 방어 관점에서 검토하고 보안 결함을 정리한다. |
 | `sec-findings-fix` | 보안 발견 사항을 분류하고 수정·검증·보고로 연결한다. |
@@ -294,7 +294,7 @@ Pixeling Desktop은 AI 회사 네 곳의 공식 실행 파일을 한 대화 화�
 | `comms-contact-center` | 대표 전화와 상담 창구에 필요한 흐름·연결 방식을 설계한다. |
 | `comms-email-sendgrid` | SendGrid로 가입·주문 메일과 뉴스레터 발송을 구성한다. |
 | `comms-sms-messaging` | 문자·알림톡·RCS·WhatsApp 등 고객 메시지 연동을 돕는다. |
-| `comms-twilio-ops` | Twilio 계정·발신 설정·시험 환경을 준비하고 운영 문제를 점검한다. |
+| `comms-twilio-ops` | Twilio 계정·발신 설정·테스트 환경을 준비하고 운영 문제를 점검한다. |
 | `comms-zoom-platform` | Zoom REST API·웹훅으로 서비스를 연결하고 문제를 진단한다. |
 | `comms-zoom-sdk` | Zoom SDK를 이용해 웹·앱 안에 회의나 화상 기능을 넣는다. |
 | `fin-bookkeeping` | 은행·카드 자료를 분류해 소규모 사업자의 장부를 정리한다. |
