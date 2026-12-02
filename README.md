@@ -37,6 +37,8 @@
 
 **상세 문서** — [Pixeling Desktop 전체 화면 · 기능](docs/desktop.md) · [AI · 스킬 268개 · 앱 도구 165개 · 연결 91곳](docs/ai.md) · [조사 · 연구](docs/research.md) · [구 Pixeling 전체 작업](docs/pix.md) · [Creimake](docs/creimake.md) · [저장소 30개 하나씩](docs/repositories.md)
 
+**포트폴리오 PDF** — [요약본 43장](pdf/portfolio-summary.pdf)(37MB · [가벼운 판 6MB](pdf/portfolio-summary-light.pdf)) · [전체 211장](pdf/portfolio-full.pdf)(15MB)
+
 <br>
 
 <p align="center">
